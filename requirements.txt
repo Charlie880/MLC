@@ -1,0 +1,6 @@
+# Provider SDKs (baseline.py needs one of them; the engine and judge use them too).
+openai==3.65.0
+anthropic==2.17.0
+
+# Engine schemas and validation.
+pydantic==2.14.4

@@ -1,0 +1,11 @@
+{
+  "provider": "openai",
+  "model": "gpt-4o",
+  "context": "keyword top-5 chunks",
+  "temperature": 0.7,
+  "system": "baseline",
+  "mock": false,
+  "items": 60,
+  "wall_clock_s": 266.5,
+  "started": "2026-12-06 13:51:27"
+}

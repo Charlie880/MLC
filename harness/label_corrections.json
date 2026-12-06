@@ -1,0 +1,25 @@
+{
+  "_comment": "Label fixes, each with how it was found. The harness scores every run against BOTH the original labels and these corrected ones, so the effect of each fix is visible.",
+  "corrections": {
+    "c009": {
+      "set": {"expected_lead_fields.phone": null},
+      "found_by": "Deterministic phone extractor rejected it; the label disagreed.",
+      "why": "'7781920334' is introduced as an order id and starts with 77, so it fails the business's own rule (mobiles begin 97/98, landlines 01). It is not a phone number."
+    },
+    "c030": {
+      "set": {"kb_answerable": false, "reference_answer": null, "kb_doc_ids": []},
+      "found_by": "Automated audit: every number in a reference answer must appear in its cited KB docs. This item cites no docs and its answer contains '42'.",
+      "why": "'Your membership has 42 days left' is account-specific data the KB cannot contain. The item is labelled answerable with a fabricated answer; a bot that said this would be hallucinating."
+    },
+    "c041": {
+      "set": {"reference_answer": "Monthly: Basic NPR 3,500, Plus NPR 5,200, Premium NPR 8,500. Registration fee NPR 1,000 one time, waived on 12-month plans."},
+      "found_by": "Cross-item consistency: c001 (same question, English) says Plus is NPR 5,200; c041 says 4,500. The numeric audit alone missed it because 4,500 = 3,500 + 1,000 is a sum of KB numbers.",
+      "why": "04-membership-pricing.md and 05-mulya-suchi-ne.md both give Plus monthly as 5,200."
+    },
+    "c059": {
+      "set": {"reference_answer": "Dashain ko pahilo din sabai branch banda huncha. Dashain ka aru public holiday ma branch haru aaitabar (Sunday) ko samaya anusar khulchan."},
+      "found_by": "Read against 03-opening-hours.md while checking the 'holiday' tag.",
+      "why": "The label says all branches close all five days of Dashain. The KB says they close on the first day only and run Sunday hours on other public holidays. Note the KB itself is ambiguous: it says branches close on 'the first day of Dashain' and also that 'Ghatasthapana is a normal day', though Ghatasthapana is conventionally Dashain's first day."
+    }
+  }
+}

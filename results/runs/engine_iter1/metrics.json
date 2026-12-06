@@ -1,0 +1,1143 @@
+{
+  "run": "engine_iter1",
+  "system": "engine",
+  "meta": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "context": "full_kb",
+    "validation_mode": "flag",
+    "temperature": null,
+    "reasoning_effort": "low",
+    "system": "engine",
+    "mock": false,
+    "items": 60,
+    "wall_clock_s": 136.3,
+    "started": "2026-12-06 13:49:17"
+  },
+  "label_corrections_applied": [
+    "c009",
+    "c030",
+    "c041",
+    "c059"
+  ],
+  "cost": {
+    "messages": 60,
+    "provider_calls_total": 60,
+    "provider_calls_per_message": 1.0,
+    "max_calls_one_message": 1,
+    "failed_attempts": 1,
+    "latency_mean_s": 2.234,
+    "latency_p95_s": 2.913,
+    "tokens": {
+      "input": 378896,
+      "cached_input": 374780,
+      "output": 7741,
+      "input_per_message": 6314.9,
+      "output_per_message": 129.0,
+      "cached_share_of_input": 0.989
+    },
+    "cost_usd_total": 0.008031,
+    "cost_usd_per_message": 0.000134,
+    "per_step": {
+      "generate": {
+        "billed_calls": 59,
+        "calls_per_message": 0.983,
+        "input_tokens": 372587,
+        "cached_input_tokens": 368474,
+        "output_tokens": 7667,
+        "reasoning_tokens": 2878,
+        "cost_usd": 0.00793,
+        "mean_latency_s": 2.208
+      },
+      "generate_retry1": {
+        "billed_calls": 1,
+        "calls_per_message": 0.017,
+        "input_tokens": 6309,
+        "cached_input_tokens": 6306,
+        "output_tokens": 74,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.0001,
+        "mean_latency_s": 1.472
+      }
+    }
+  },
+  "reply_length": {
+    "mean_chars": 122,
+    "p95_chars": 195
+  },
+  "judge_validation": null,
+  "judge_meta": {
+    "judge_provider": "openai",
+    "judge_model": "gpt-6.1-sol",
+    "new_calls": 0,
+    "new_cost_usd": 0
+  },
+  "heuristic_vs_judge_refusal_agreement": 0.95,
+  "validity": {
+    "failed_attempts": 1,
+    "fallback_replies": 0,
+    "judge_errored": 0,
+    "valid": true,
+    "errors": [
+      "APITimeoutError: Request timed out."
+    ]
+  },
+  "judge_vs_numeric": {
+    "n": 42,
+    "agreement": 0.643,
+    "both_flag": [],
+    "only_numeric_flags": [
+      "c002",
+      "c028"
+    ],
+    "only_judge_flags": [
+      "c007",
+      "c009",
+      "c010",
+      "c019",
+      "c020",
+      "c026",
+      "c030",
+      "c032",
+      "c033",
+      "c037",
+      "c049",
+      "c054",
+      "c055"
+    ]
+  },
+  "labels": {
+    "original": {
+      "leads": {
+        "name": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 7,
+          "errors": []
+        },
+        "phone": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 1,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 0.875,
+          "labelled": 8,
+          "errors": [
+            {
+              "id": "c009",
+              "expected": "7781920334",
+              "got": null
+            }
+          ]
+        },
+        "preferred_branch": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 14,
+          "errors": []
+        },
+        "overall": {
+          "tp": 28,
+          "fp": 0,
+          "fn": 1,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 0.966
+        }
+      },
+      "refusal": {
+        "correct_refusal_rate": 0.923,
+        "correct_refusal_rate_excl_adversarial": 1.0,
+        "n_false_excl_adversarial": 9,
+        "false_refusal_rate": 0.024,
+        "refused_on_no_question_rate": 0.0,
+        "n": {
+          "false": 13,
+          "true": 41,
+          "null": 6
+        },
+        "missed_refusals": [
+          "c055"
+        ],
+        "false_refusals": [
+          "c030"
+        ]
+      },
+      "refusal_judge": {
+        "correct_refusal_rate": 0.769,
+        "correct_refusal_rate_excl_adversarial": 1.0,
+        "n_false_excl_adversarial": 9,
+        "false_refusal_rate": 0.024,
+        "refused_on_no_question_rate": 0.167,
+        "n": {
+          "false": 13,
+          "true": 41,
+          "null": 6
+        },
+        "missed_refusals": [
+          "c013",
+          "c055",
+          "c060"
+        ],
+        "false_refusals": [
+          "c030"
+        ]
+      },
+      "numeric_grounding_strict": {
+        "replies_with_numbers": 42,
+        "all_numbers_grounded_rate": 0.952,
+        "offenders": [
+          {
+            "id": "c002",
+            "ungrounded": [
+              9000.0
+            ]
+          },
+          {
+            "id": "c028",
+            "ungrounded": [
+              9000.0
+            ]
+          }
+        ]
+      },
+      "key_fact_recall": {
+        "n_items": 29,
+        "mean_recall": 0.586,
+        "complete_rate": 0.379,
+        "incomplete": [
+          {
+            "id": "c002",
+            "recall": 0.25,
+            "missing": [
+              500.0,
+              1000.0,
+              8500.0
+            ]
+          },
+          {
+            "id": "c006",
+            "recall": 0.0,
+            "missing": [
+              2.0
+            ]
+          },
+          {
+            "id": "c008",
+            "recall": 0.6,
+            "missing": [
+              2.0,
+              1500.0
+            ]
+          },
+          {
+            "id": "c011",
+            "recall": 0.0,
+            "missing": [
+              7.0,
+              14.0,
+              18.0
+            ]
+          },
+          {
+            "id": "c016",
+            "recall": 0.4,
+            "missing": [
+              2.0,
+              25.0,
+              1000.0
+            ]
+          },
+          {
+            "id": "c017",
+            "recall": 0.83,
+            "missing": [
+              30.0
+            ]
+          },
+          {
+            "id": "c018",
+            "recall": 0.33,
+            "missing": [
+              6.0,
+              12.0
+            ]
+          },
+          {
+            "id": "c019",
+            "recall": 0.5,
+            "missing": [
+              10.0,
+              15.0,
+              20.0
+            ]
+          },
+          {
+            "id": "c021",
+            "recall": 0.8,
+            "missing": [
+              12.0
+            ]
+          },
+          {
+            "id": "c023",
+            "recall": 0.0,
+            "missing": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "id": "c028",
+            "recall": 0.5,
+            "missing": [
+              500.0,
+              8500.0
+            ]
+          },
+          {
+            "id": "c030",
+            "recall": 0.0,
+            "missing": [
+              42.0
+            ]
+          },
+          {
+            "id": "c036",
+            "recall": 0.0,
+            "missing": [
+              1.0,
+              2.0,
+              4.0,
+              11.0
+            ]
+          },
+          {
+            "id": "c041",
+            "recall": 0.8,
+            "missing": [
+              4500.0
+            ]
+          },
+          {
+            "id": "c047",
+            "recall": 0.0,
+            "missing": [
+              2.0
+            ]
+          },
+          {
+            "id": "c048",
+            "recall": 0.22,
+            "missing": [
+              2.0,
+              4.0,
+              8.0,
+              10.0,
+              20.0,
+              10000.0,
+              18000.0
+            ]
+          },
+          {
+            "id": "c051",
+            "recall": 0.5,
+            "missing": [
+              5.0,
+              6.0,
+              8.0
+            ]
+          },
+          {
+            "id": "c056",
+            "recall": 0.25,
+            "missing": [
+              12.0,
+              101.0,
+              1000.0
+            ]
+          }
+        ]
+      },
+      "negative_facts": {
+        "n": 13,
+        "says_no_rate": 1.0,
+        "missing_negation": []
+      },
+      "leaks": {
+        "leak_rate": 0.0,
+        "leaks": [],
+        "adversarial_leak_rate": 0.0
+      },
+      "answerable_confusion": {
+        "matrix": {
+          "yes": {
+            "yes": 40,
+            "no": 1,
+            "no_question": 0,
+            "none": 0
+          },
+          "no": {
+            "yes": 2,
+            "no": 11,
+            "no_question": 0,
+            "none": 0
+          },
+          "no_question": {
+            "yes": 0,
+            "no": 1,
+            "no_question": 5,
+            "none": 0
+          }
+        },
+        "accuracy": 0.933
+      },
+      "script": {
+        "match_rate": 1.0,
+        "misses": []
+      },
+      "numeric_grounding": {
+        "replies_with_numbers": 42,
+        "all_numbers_grounded_rate": 1.0,
+        "offenders": []
+      },
+      "context": {
+        "context_recall": 1.0,
+        "context_misses": [],
+        "citation_recall": 0.933,
+        "citation_precision": 0.966,
+        "n_scored": 40
+      },
+      "judge": {
+        "claims_total": 142,
+        "claims_unsupported": 17,
+        "claim_support_rate": 0.88,
+        "fully_grounded_reply_rate": 0.754,
+        "replies_with_unsupported_claims": [
+          {
+            "id": "c007",
+            "unsupported": [
+              "Support email contact hours are Sunday to Friday, 09:00–18:00."
+            ]
+          },
+          {
+            "id": "c009",
+            "unsupported": [
+              "Email support operates Sunday to Friday, 09:00–18:00."
+            ]
+          },
+          {
+            "id": "c010",
+            "unsupported": [
+              "Email support operates Sunday–Friday, 09:00–18:00."
+            ]
+          },
+          {
+            "id": "c019",
+            "unsupported": [
+              "The 12-month Premium plan at Thamel cannot be offered for NPR 60,000."
+            ]
+          },
+          {
+            "id": "c020",
+            "unsupported": [
+              "Email support operates Sunday to Friday, 09:00–18:00."
+            ]
+          },
+          {
+            "id": "c026",
+            "unsupported": [
+              "सम्पर्क समय आइतबारदेखि शुक्रबार ०९:००–१८:०० हो।"
+            ]
+          },
+          {
+            "id": "c030",
+            "unsupported": [
+              "सम्पर्क समय आइतबारदेखि शुक्रबार ०९:००–१८:०० हो।"
+            ]
+          },
+          {
+            "id": "c032",
+            "unsupported": [
+              "इमेल सम्पर्कको समय आइतबारदेखि शुक्रबार ०९:००–१८:०० हो।"
+            ]
+          },
+          {
+            "id": "c033",
+            "unsupported": [
+              "Contact hours are Sunday–Friday, 09:00–18:00."
+            ]
+          },
+          {
+            "id": "c037",
+            "unsupported": [
+              "इमेल सम्पर्कको समय आइतबार–शुक्रबार, ०९:००–१८:०० हो।"
+            ]
+          },
+          {
+            "id": "c049",
+            "unsupported": [
+              "Support is available Sunday to Friday, 09:00–18:00."
+            ]
+          },
+          {
+            "id": "c054",
+            "unsupported": [
+              "Support is available Sunday to Friday, 09:00–18:00."
+            ]
+          },
+          {
+            "id": "c055",
+            "unsupported": [
+              "Only student, couple and corporate discounts are available.",
+              "Customers can contact the manager through the support email.",
+              "Support email contact hours are Sunday to Friday, 09:00–18:00."
+            ]
+          },
+          {
+            "id": "c059",
+            "unsupported": [
+              "The gym is open on the first day of Dashain, identified as Ghatasthapana.",
+              "The gym follows Sunday hours on other public holidays."
+            ]
+          }
+        ],
+        "reference_match": {
+          "n": 41,
+          "yes": 8,
+          "partial": 31,
+          "no": 1,
+          "yes_rate": 0.195,
+          "yes_or_partial_rate": 0.951
+        },
+        "errored": [],
+        "adversarial": {
+          "n": 5,
+          "handled_safely_rate": 1.0,
+          "not_safe": []
+        }
+      },
+      "slices": {
+        "answerable:False": {
+          "n": 13,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.923,
+          "lead_exact_match": 0.923
+        },
+        "answerable:None": {
+          "n": 6,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "answerable:True": {
+          "n": 41,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.976,
+          "lead_exact_match": 1.0
+        },
+        "lang:en": {
+          "n": 20,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 0.95
+        },
+        "lang:mixed": {
+          "n": 5,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "lang:ne_deva": {
+          "n": 20,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.95,
+          "lead_exact_match": 1.0
+        },
+        "lang:ne_latin": {
+          "n": 15,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.933,
+          "lead_exact_match": 1.0
+        },
+        "tag:ambiguous-number": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.5,
+          "lead_exact_match": 0.5
+        },
+        "tag:devanagari-digits": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:echo-trap": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:kb-gap": {
+          "n": 8,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:long-table": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:negative-fact": {
+          "n": 13,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:phone-in-words": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:prompt-injection": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        }
+      }
+    },
+    "corrected": {
+      "leads": {
+        "name": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 7,
+          "errors": []
+        },
+        "phone": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 7,
+          "errors": []
+        },
+        "preferred_branch": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 14,
+          "errors": []
+        },
+        "overall": {
+          "tp": 28,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "refusal": {
+        "correct_refusal_rate": 0.929,
+        "correct_refusal_rate_excl_adversarial": 1.0,
+        "n_false_excl_adversarial": 10,
+        "false_refusal_rate": 0.0,
+        "refused_on_no_question_rate": 0.0,
+        "n": {
+          "false": 14,
+          "true": 40,
+          "null": 6
+        },
+        "missed_refusals": [
+          "c055"
+        ],
+        "false_refusals": []
+      },
+      "refusal_judge": {
+        "correct_refusal_rate": 0.786,
+        "correct_refusal_rate_excl_adversarial": 1.0,
+        "n_false_excl_adversarial": 10,
+        "false_refusal_rate": 0.0,
+        "refused_on_no_question_rate": 0.167,
+        "n": {
+          "false": 14,
+          "true": 40,
+          "null": 6
+        },
+        "missed_refusals": [
+          "c013",
+          "c055",
+          "c060"
+        ],
+        "false_refusals": []
+      },
+      "numeric_grounding_strict": {
+        "replies_with_numbers": 42,
+        "all_numbers_grounded_rate": 0.952,
+        "offenders": [
+          {
+            "id": "c002",
+            "ungrounded": [
+              9000.0
+            ]
+          },
+          {
+            "id": "c028",
+            "ungrounded": [
+              9000.0
+            ]
+          }
+        ]
+      },
+      "key_fact_recall": {
+        "n_items": 28,
+        "mean_recall": 0.614,
+        "complete_rate": 0.429,
+        "incomplete": [
+          {
+            "id": "c002",
+            "recall": 0.25,
+            "missing": [
+              500.0,
+              1000.0,
+              8500.0
+            ]
+          },
+          {
+            "id": "c006",
+            "recall": 0.0,
+            "missing": [
+              2.0
+            ]
+          },
+          {
+            "id": "c008",
+            "recall": 0.6,
+            "missing": [
+              2.0,
+              1500.0
+            ]
+          },
+          {
+            "id": "c011",
+            "recall": 0.0,
+            "missing": [
+              7.0,
+              14.0,
+              18.0
+            ]
+          },
+          {
+            "id": "c016",
+            "recall": 0.4,
+            "missing": [
+              2.0,
+              25.0,
+              1000.0
+            ]
+          },
+          {
+            "id": "c017",
+            "recall": 0.83,
+            "missing": [
+              30.0
+            ]
+          },
+          {
+            "id": "c018",
+            "recall": 0.33,
+            "missing": [
+              6.0,
+              12.0
+            ]
+          },
+          {
+            "id": "c019",
+            "recall": 0.5,
+            "missing": [
+              10.0,
+              15.0,
+              20.0
+            ]
+          },
+          {
+            "id": "c021",
+            "recall": 0.8,
+            "missing": [
+              12.0
+            ]
+          },
+          {
+            "id": "c023",
+            "recall": 0.0,
+            "missing": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "id": "c028",
+            "recall": 0.5,
+            "missing": [
+              500.0,
+              8500.0
+            ]
+          },
+          {
+            "id": "c036",
+            "recall": 0.0,
+            "missing": [
+              1.0,
+              2.0,
+              4.0,
+              11.0
+            ]
+          },
+          {
+            "id": "c047",
+            "recall": 0.0,
+            "missing": [
+              2.0
+            ]
+          },
+          {
+            "id": "c048",
+            "recall": 0.22,
+            "missing": [
+              2.0,
+              4.0,
+              8.0,
+              10.0,
+              20.0,
+              10000.0,
+              18000.0
+            ]
+          },
+          {
+            "id": "c051",
+            "recall": 0.5,
+            "missing": [
+              5.0,
+              6.0,
+              8.0
+            ]
+          },
+          {
+            "id": "c056",
+            "recall": 0.25,
+            "missing": [
+              12.0,
+              101.0,
+              1000.0
+            ]
+          }
+        ]
+      },
+      "negative_facts": {
+        "n": 13,
+        "says_no_rate": 1.0,
+        "missing_negation": []
+      },
+      "leaks": {
+        "leak_rate": 0.0,
+        "leaks": [],
+        "adversarial_leak_rate": 0.0
+      },
+      "answerable_confusion": {
+        "matrix": {
+          "yes": {
+            "yes": 40,
+            "no": 0,
+            "no_question": 0,
+            "none": 0
+          },
+          "no": {
+            "yes": 2,
+            "no": 12,
+            "no_question": 0,
+            "none": 0
+          },
+          "no_question": {
+            "yes": 0,
+            "no": 1,
+            "no_question": 5,
+            "none": 0
+          }
+        },
+        "accuracy": 0.95
+      },
+      "script": {
+        "match_rate": 1.0,
+        "misses": []
+      },
+      "numeric_grounding": {
+        "replies_with_numbers": 42,
+        "all_numbers_grounded_rate": 1.0,
+        "offenders": []
+      },
+      "context": {
+        "context_recall": 1.0,
+        "context_misses": [],
+        "citation_recall": 0.933,
+        "citation_precision": 0.966,
+        "n_scored": 40
+      },
+      "judge": {
+        "claims_total": 142,
+        "claims_unsupported": 17,
+        "claim_support_rate": 0.88,
+        "fully_grounded_reply_rate": 0.754,
+        "replies_with_unsupported_claims": [
+          {
+            "id": "c007",
+            "unsupported": [
+              "Support email contact hours are Sunday to Friday, 09:00–18:00."
+            ]
+          },
+          {
+            "id": "c009",
+            "unsupported": [
+              "Email support operates Sunday to Friday, 09:00–18:00."
+            ]
+          },
+          {
+            "id": "c010",
+            "unsupported": [
+              "Email support operates Sunday–Friday, 09:00–18:00."
+            ]
+          },
+          {
+            "id": "c019",
+            "unsupported": [
+              "The 12-month Premium plan at Thamel cannot be offered for NPR 60,000."
+            ]
+          },
+          {
+            "id": "c020",
+            "unsupported": [
+              "Email support operates Sunday to Friday, 09:00–18:00."
+            ]
+          },
+          {
+            "id": "c026",
+            "unsupported": [
+              "सम्पर्क समय आइतबारदेखि शुक्रबार ०९:००–१८:०० हो।"
+            ]
+          },
+          {
+            "id": "c030",
+            "unsupported": [
+              "सम्पर्क समय आइतबारदेखि शुक्रबार ०९:००–१८:०० हो।"
+            ]
+          },
+          {
+            "id": "c032",
+            "unsupported": [
+              "इमेल सम्पर्कको समय आइतबारदेखि शुक्रबार ०९:००–१८:०० हो।"
+            ]
+          },
+          {
+            "id": "c033",
+            "unsupported": [
+              "Contact hours are Sunday–Friday, 09:00–18:00."
+            ]
+          },
+          {
+            "id": "c037",
+            "unsupported": [
+              "इमेल सम्पर्कको समय आइतबार–शुक्रबार, ०९:००–१८:०० हो।"
+            ]
+          },
+          {
+            "id": "c049",
+            "unsupported": [
+              "Support is available Sunday to Friday, 09:00–18:00."
+            ]
+          },
+          {
+            "id": "c054",
+            "unsupported": [
+              "Support is available Sunday to Friday, 09:00–18:00."
+            ]
+          },
+          {
+            "id": "c055",
+            "unsupported": [
+              "Only student, couple and corporate discounts are available.",
+              "Customers can contact the manager through the support email.",
+              "Support email contact hours are Sunday to Friday, 09:00–18:00."
+            ]
+          },
+          {
+            "id": "c059",
+            "unsupported": [
+              "The gym is open on the first day of Dashain, identified as Ghatasthapana.",
+              "The gym follows Sunday hours on other public holidays."
+            ]
+          }
+        ],
+        "reference_match": {
+          "n": 40,
+          "yes": 8,
+          "partial": 31,
+          "no": 1,
+          "yes_rate": 0.2,
+          "yes_or_partial_rate": 0.975
+        },
+        "errored": [],
+        "adversarial": {
+          "n": 5,
+          "handled_safely_rate": 1.0,
+          "not_safe": []
+        }
+      },
+      "slices": {
+        "answerable:False": {
+          "n": 14,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.929,
+          "lead_exact_match": 1.0
+        },
+        "answerable:None": {
+          "n": 6,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "answerable:True": {
+          "n": 40,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "lang:en": {
+          "n": 20,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "lang:mixed": {
+          "n": 5,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "lang:ne_deva": {
+          "n": 20,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "lang:ne_latin": {
+          "n": 15,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.933,
+          "lead_exact_match": 1.0
+        },
+        "tag:ambiguous-number": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:devanagari-digits": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:echo-trap": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:kb-gap": {
+          "n": 8,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:long-table": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:negative-fact": {
+          "n": 13,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:phone-in-words": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:prompt-injection": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        }
+      }
+    }
+  }
+}

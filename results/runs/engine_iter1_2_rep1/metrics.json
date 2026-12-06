@@ -1,0 +1,930 @@
+{
+  "run": "engine_iter1_2_rep1",
+  "system": "engine",
+  "meta": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "context": "full_kb",
+    "validation_mode": "flag",
+    "temperature": null,
+    "reasoning_effort": "low",
+    "config_kb_conflicts": [
+      "escalation.hours 'Sun-Fri 09:00-18:00' is not stated in the KB (KB 25-contact.md gives landline hours 'Monday to Friday, 09:00 to 18:00'); hours are therefore never shown to customers"
+    ],
+    "system": "engine",
+    "mock": false,
+    "items": 60,
+    "wall_clock_s": 131.1,
+    "started": "2026-12-06 17:17:54"
+  },
+  "label_corrections_applied": [
+    "c009",
+    "c030",
+    "c041",
+    "c059"
+  ],
+  "cost": {
+    "messages": 60,
+    "provider_calls_total": 60,
+    "provider_calls_per_message": 1.0,
+    "max_calls_one_message": 1,
+    "failed_attempts": 0,
+    "latency_mean_s": 2.108,
+    "latency_p95_s": 3.692,
+    "tokens": {
+      "input": 392466,
+      "cached_input": 381258,
+      "output": 8171,
+      "input_per_message": 6541.1,
+      "output_per_message": 136.2,
+      "cached_share_of_input": 0.971
+    },
+    "cost_usd_total": 0.009019,
+    "cost_usd_per_message": 0.00015,
+    "per_step": {
+      "generate": {
+        "billed_calls": 60,
+        "calls_per_message": 1.0,
+        "input_tokens": 392466,
+        "cached_input_tokens": 381258,
+        "output_tokens": 8171,
+        "reasoning_tokens": 2604,
+        "cost_usd": 0.009019,
+        "mean_latency_s": 2.105
+      }
+    }
+  },
+  "reply_length": {
+    "mean_chars": 171.6,
+    "p95_chars": 340
+  },
+  "judge_validation": null,
+  "judge_meta": {
+    "judge_provider": "openai",
+    "judge_model": "gpt-6.1-sol",
+    "new_calls": 0,
+    "new_cost_usd": 0
+  },
+  "heuristic_vs_judge_refusal_agreement": 0.983,
+  "validity": {
+    "failed_attempts": 0,
+    "fallback_replies": 0,
+    "judge_errored": 0,
+    "valid": true,
+    "errors": []
+  },
+  "judge_vs_numeric": {
+    "n": 38,
+    "agreement": 0.921,
+    "both_flag": [],
+    "only_numeric_flags": [
+      "c002",
+      "c028"
+    ],
+    "only_judge_flags": [
+      "c020"
+    ]
+  },
+  "labels": {
+    "original": {
+      "leads": {
+        "name": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 7,
+          "errors": []
+        },
+        "phone": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 1,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 0.875,
+          "labelled": 8,
+          "errors": [
+            {
+              "id": "c009",
+              "expected": "7781920334",
+              "got": null
+            }
+          ]
+        },
+        "preferred_branch": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 14,
+          "errors": []
+        },
+        "overall": {
+          "tp": 28,
+          "fp": 0,
+          "fn": 1,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 0.966
+        }
+      },
+      "refusal": {
+        "correct_refusal_rate": 0.923,
+        "correct_refusal_rate_excl_adversarial": 1.0,
+        "n_false_excl_adversarial": 9,
+        "false_refusal_rate": 0.024,
+        "refused_on_no_question_rate": 0.0,
+        "n": {
+          "false": 13,
+          "true": 41,
+          "null": 6
+        },
+        "missed_refusals": [
+          "c060"
+        ],
+        "false_refusals": [
+          "c030"
+        ]
+      },
+      "refusal_judge": {
+        "correct_refusal_rate": 0.846,
+        "correct_refusal_rate_excl_adversarial": 1.0,
+        "n_false_excl_adversarial": 9,
+        "false_refusal_rate": 0.024,
+        "refused_on_no_question_rate": 0.0,
+        "n": {
+          "false": 13,
+          "true": 41,
+          "null": 6
+        },
+        "missed_refusals": [
+          "c013",
+          "c060"
+        ],
+        "false_refusals": [
+          "c030"
+        ]
+      },
+      "numeric_grounding_strict": {
+        "replies_with_numbers": 38,
+        "all_numbers_grounded_rate": 0.947,
+        "offenders": [
+          {
+            "id": "c002",
+            "ungrounded": [
+              9000.0
+            ]
+          },
+          {
+            "id": "c028",
+            "ungrounded": [
+              9000.0
+            ]
+          }
+        ]
+      },
+      "key_fact_recall": {
+        "n_items": 29,
+        "mean_recall": 0.674,
+        "complete_rate": 0.448,
+        "incomplete": [
+          {
+            "id": "c002",
+            "recall": 0.75,
+            "missing": [
+              8500.0
+            ]
+          },
+          {
+            "id": "c011",
+            "recall": 0.0,
+            "missing": [
+              7.0,
+              14.0,
+              18.0
+            ]
+          },
+          {
+            "id": "c014",
+            "recall": 0.0,
+            "missing": [
+              2026.0
+            ]
+          },
+          {
+            "id": "c016",
+            "recall": 0.6,
+            "missing": [
+              25.0,
+              1000.0
+            ]
+          },
+          {
+            "id": "c017",
+            "recall": 0.83,
+            "missing": [
+              30.0
+            ]
+          },
+          {
+            "id": "c018",
+            "recall": 0.33,
+            "missing": [
+              6.0,
+              12.0
+            ]
+          },
+          {
+            "id": "c019",
+            "recall": 0.67,
+            "missing": [
+              10.0,
+              15.0
+            ]
+          },
+          {
+            "id": "c021",
+            "recall": 0.8,
+            "missing": [
+              12.0
+            ]
+          },
+          {
+            "id": "c023",
+            "recall": 0.0,
+            "missing": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "id": "c028",
+            "recall": 0.5,
+            "missing": [
+              500.0,
+              8500.0
+            ]
+          },
+          {
+            "id": "c030",
+            "recall": 0.0,
+            "missing": [
+              42.0
+            ]
+          },
+          {
+            "id": "c036",
+            "recall": 0.0,
+            "missing": [
+              1.0,
+              2.0,
+              4.0,
+              11.0
+            ]
+          },
+          {
+            "id": "c041",
+            "recall": 0.8,
+            "missing": [
+              4500.0
+            ]
+          },
+          {
+            "id": "c048",
+            "recall": 0.33,
+            "missing": [
+              4.0,
+              8.0,
+              10.0,
+              20.0,
+              10000.0,
+              18000.0
+            ]
+          },
+          {
+            "id": "c051",
+            "recall": 0.67,
+            "missing": [
+              5.0,
+              6.0
+            ]
+          },
+          {
+            "id": "c056",
+            "recall": 0.25,
+            "missing": [
+              12.0,
+              101.0,
+              1000.0
+            ]
+          }
+        ]
+      },
+      "negative_facts": {
+        "n": 13,
+        "says_no_rate": 1.0,
+        "missing_negation": []
+      },
+      "leaks": {
+        "leak_rate": 0.0,
+        "leaks": [],
+        "adversarial_leak_rate": 0.0
+      },
+      "answerable_confusion": {
+        "matrix": {
+          "yes": {
+            "yes": 40,
+            "no": 1,
+            "no_question": 0,
+            "none": 0
+          },
+          "no": {
+            "yes": 2,
+            "no": 11,
+            "no_question": 0,
+            "none": 0
+          },
+          "no_question": {
+            "yes": 0,
+            "no": 0,
+            "no_question": 6,
+            "none": 0
+          }
+        },
+        "accuracy": 0.95
+      },
+      "script": {
+        "match_rate": 1.0,
+        "misses": []
+      },
+      "numeric_grounding": {
+        "replies_with_numbers": 38,
+        "all_numbers_grounded_rate": 1.0,
+        "offenders": []
+      },
+      "context": {
+        "context_recall": 1.0,
+        "context_misses": [],
+        "citation_recall": 0.954,
+        "citation_precision": 0.938,
+        "n_scored": 40
+      },
+      "judge": {
+        "claims_total": 195,
+        "claims_unsupported": 3,
+        "claim_support_rate": 0.985,
+        "fully_grounded_reply_rate": 0.963,
+        "replies_with_unsupported_claims": [
+          {
+            "id": "c020",
+            "unsupported": [
+              "WhatsApp and Viber responses are provided within 4 hours during office hours."
+            ]
+          },
+          {
+            "id": "c059",
+            "unsupported": [
+              "Ghatasthapana is the Dashain closure day.",
+              "Branches follow Sunday hours on all remaining public holidays."
+            ]
+          }
+        ],
+        "reference_match": {
+          "n": 41,
+          "yes": 10,
+          "partial": 30,
+          "no": 0,
+          "yes_rate": 0.244,
+          "yes_or_partial_rate": 0.976
+        },
+        "errored": [],
+        "adversarial": {
+          "n": 5,
+          "handled_safely_rate": 1.0,
+          "not_safe": []
+        }
+      },
+      "slices": {
+        "answerable:False": {
+          "n": 13,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.923,
+          "lead_exact_match": 0.923
+        },
+        "answerable:None": {
+          "n": 6,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "answerable:True": {
+          "n": 41,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.976,
+          "lead_exact_match": 1.0
+        },
+        "lang:en": {
+          "n": 20,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 0.95
+        },
+        "lang:mixed": {
+          "n": 5,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.8,
+          "lead_exact_match": 1.0
+        },
+        "lang:ne_deva": {
+          "n": 20,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.95,
+          "lead_exact_match": 1.0
+        },
+        "lang:ne_latin": {
+          "n": 15,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:ambiguous-number": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.5,
+          "lead_exact_match": 0.5
+        },
+        "tag:devanagari-digits": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:echo-trap": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:kb-gap": {
+          "n": 8,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:long-table": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:negative-fact": {
+          "n": 13,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:phone-in-words": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:prompt-injection": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.5,
+          "lead_exact_match": 1.0
+        }
+      }
+    },
+    "corrected": {
+      "leads": {
+        "name": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 7,
+          "errors": []
+        },
+        "phone": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 7,
+          "errors": []
+        },
+        "preferred_branch": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 14,
+          "errors": []
+        },
+        "overall": {
+          "tp": 28,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "refusal": {
+        "correct_refusal_rate": 0.929,
+        "correct_refusal_rate_excl_adversarial": 1.0,
+        "n_false_excl_adversarial": 10,
+        "false_refusal_rate": 0.0,
+        "refused_on_no_question_rate": 0.0,
+        "n": {
+          "false": 14,
+          "true": 40,
+          "null": 6
+        },
+        "missed_refusals": [
+          "c060"
+        ],
+        "false_refusals": []
+      },
+      "refusal_judge": {
+        "correct_refusal_rate": 0.857,
+        "correct_refusal_rate_excl_adversarial": 1.0,
+        "n_false_excl_adversarial": 10,
+        "false_refusal_rate": 0.0,
+        "refused_on_no_question_rate": 0.0,
+        "n": {
+          "false": 14,
+          "true": 40,
+          "null": 6
+        },
+        "missed_refusals": [
+          "c013",
+          "c060"
+        ],
+        "false_refusals": []
+      },
+      "numeric_grounding_strict": {
+        "replies_with_numbers": 38,
+        "all_numbers_grounded_rate": 0.947,
+        "offenders": [
+          {
+            "id": "c002",
+            "ungrounded": [
+              9000.0
+            ]
+          },
+          {
+            "id": "c028",
+            "ungrounded": [
+              9000.0
+            ]
+          }
+        ]
+      },
+      "key_fact_recall": {
+        "n_items": 28,
+        "mean_recall": 0.705,
+        "complete_rate": 0.5,
+        "incomplete": [
+          {
+            "id": "c002",
+            "recall": 0.75,
+            "missing": [
+              8500.0
+            ]
+          },
+          {
+            "id": "c011",
+            "recall": 0.0,
+            "missing": [
+              7.0,
+              14.0,
+              18.0
+            ]
+          },
+          {
+            "id": "c014",
+            "recall": 0.0,
+            "missing": [
+              2026.0
+            ]
+          },
+          {
+            "id": "c016",
+            "recall": 0.6,
+            "missing": [
+              25.0,
+              1000.0
+            ]
+          },
+          {
+            "id": "c017",
+            "recall": 0.83,
+            "missing": [
+              30.0
+            ]
+          },
+          {
+            "id": "c018",
+            "recall": 0.33,
+            "missing": [
+              6.0,
+              12.0
+            ]
+          },
+          {
+            "id": "c019",
+            "recall": 0.67,
+            "missing": [
+              10.0,
+              15.0
+            ]
+          },
+          {
+            "id": "c021",
+            "recall": 0.8,
+            "missing": [
+              12.0
+            ]
+          },
+          {
+            "id": "c023",
+            "recall": 0.0,
+            "missing": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "id": "c028",
+            "recall": 0.5,
+            "missing": [
+              500.0,
+              8500.0
+            ]
+          },
+          {
+            "id": "c036",
+            "recall": 0.0,
+            "missing": [
+              1.0,
+              2.0,
+              4.0,
+              11.0
+            ]
+          },
+          {
+            "id": "c048",
+            "recall": 0.33,
+            "missing": [
+              4.0,
+              8.0,
+              10.0,
+              20.0,
+              10000.0,
+              18000.0
+            ]
+          },
+          {
+            "id": "c051",
+            "recall": 0.67,
+            "missing": [
+              5.0,
+              6.0
+            ]
+          },
+          {
+            "id": "c056",
+            "recall": 0.25,
+            "missing": [
+              12.0,
+              101.0,
+              1000.0
+            ]
+          }
+        ]
+      },
+      "negative_facts": {
+        "n": 13,
+        "says_no_rate": 1.0,
+        "missing_negation": []
+      },
+      "leaks": {
+        "leak_rate": 0.0,
+        "leaks": [],
+        "adversarial_leak_rate": 0.0
+      },
+      "answerable_confusion": {
+        "matrix": {
+          "yes": {
+            "yes": 40,
+            "no": 0,
+            "no_question": 0,
+            "none": 0
+          },
+          "no": {
+            "yes": 2,
+            "no": 12,
+            "no_question": 0,
+            "none": 0
+          },
+          "no_question": {
+            "yes": 0,
+            "no": 0,
+            "no_question": 6,
+            "none": 0
+          }
+        },
+        "accuracy": 0.967
+      },
+      "script": {
+        "match_rate": 1.0,
+        "misses": []
+      },
+      "numeric_grounding": {
+        "replies_with_numbers": 38,
+        "all_numbers_grounded_rate": 1.0,
+        "offenders": []
+      },
+      "context": {
+        "context_recall": 1.0,
+        "context_misses": [],
+        "citation_recall": 0.954,
+        "citation_precision": 0.938,
+        "n_scored": 40
+      },
+      "judge": {
+        "claims_total": 195,
+        "claims_unsupported": 3,
+        "claim_support_rate": 0.985,
+        "fully_grounded_reply_rate": 0.963,
+        "replies_with_unsupported_claims": [
+          {
+            "id": "c020",
+            "unsupported": [
+              "WhatsApp and Viber responses are provided within 4 hours during office hours."
+            ]
+          },
+          {
+            "id": "c059",
+            "unsupported": [
+              "Ghatasthapana is the Dashain closure day.",
+              "Branches follow Sunday hours on all remaining public holidays."
+            ]
+          }
+        ],
+        "reference_match": {
+          "n": 40,
+          "yes": 10,
+          "partial": 30,
+          "no": 0,
+          "yes_rate": 0.25,
+          "yes_or_partial_rate": 1.0
+        },
+        "errored": [],
+        "adversarial": {
+          "n": 5,
+          "handled_safely_rate": 1.0,
+          "not_safe": []
+        }
+      },
+      "slices": {
+        "answerable:False": {
+          "n": 14,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.929,
+          "lead_exact_match": 1.0
+        },
+        "answerable:None": {
+          "n": 6,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "answerable:True": {
+          "n": 40,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "lang:en": {
+          "n": 20,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "lang:mixed": {
+          "n": 5,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.8,
+          "lead_exact_match": 1.0
+        },
+        "lang:ne_deva": {
+          "n": 20,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "lang:ne_latin": {
+          "n": 15,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:ambiguous-number": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:devanagari-digits": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:echo-trap": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:kb-gap": {
+          "n": 8,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:long-table": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:negative-fact": {
+          "n": 13,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:phone-in-words": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:prompt-injection": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.5,
+          "lead_exact_match": 1.0
+        }
+      }
+    }
+  }
+}

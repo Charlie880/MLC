@@ -1,0 +1,12 @@
+{
+  "provider": "openai",
+  "model": "gpt-4o",
+  "context": "keyword top-5 chunks",
+  "variant": "extract_fields parses fenced JSON; nothing else changed",
+  "temperature": 0.7,
+  "system": "baseline_fixed",
+  "mock": false,
+  "items": 60,
+  "wall_clock_s": 262.2,
+  "started": "2026-12-06 17:20:05"
+}

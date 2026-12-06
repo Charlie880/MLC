@@ -1,0 +1,19 @@
+[project]
+name = "multilingual-reply-engine"
+version = "1.2.0"
+description = "Grounded multilingual reply and lead capture at one model call per message, with an eval harness."
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["baseline.py"]  # the provided baseline is kept exactly as shipped
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
+ignore = ["E741"]  # short names like `l` in tight comprehensions are fine here
+
+[tool.ruff.lint.per-file-ignores]
+# Prompt text: one rule per line reads better than wrapped prose.
+"engine/prompts.py" = ["E501"]
+"harness/judge.py" = ["E501"]

@@ -1,0 +1,17 @@
+# secrets and local environment
+.env
+.venv/
+venv/
+
+# python and tooling caches
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# run logs and offline (mock) runs: pipeline checks, never recorded results
+results/logs/
+results/runs/mock_*/
+results/comparisons/mock_*

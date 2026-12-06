@@ -1,0 +1,911 @@
+{
+  "run": "engine_iter1_1",
+  "system": "engine",
+  "meta": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "context": "full_kb",
+    "validation_mode": "flag",
+    "temperature": null,
+    "reasoning_effort": "low",
+    "config_kb_conflicts": [
+      "escalation.hours 'Sun-Fri 09:00-18:00' is not stated in the KB (KB 25-contact.md gives landline hours 'Monday to Friday, 09:00 to 18:00'); hours are therefore never shown to customers"
+    ],
+    "system": "engine",
+    "mock": false,
+    "items": 60,
+    "wall_clock_s": 117.2,
+    "started": "2026-12-06 15:56:53"
+  },
+  "label_corrections_applied": [
+    "c009",
+    "c030",
+    "c041",
+    "c059"
+  ],
+  "cost": {
+    "messages": 60,
+    "provider_calls_total": 60,
+    "provider_calls_per_message": 1.0,
+    "max_calls_one_message": 1,
+    "failed_attempts": 0,
+    "latency_mean_s": 1.872,
+    "latency_p95_s": 3.064,
+    "tokens": {
+      "input": 391446,
+      "cached_input": 380255,
+      "output": 8164,
+      "input_per_message": 6524.1,
+      "output_per_message": 136.1,
+      "cached_share_of_input": 0.971
+    },
+    "cost_usd_total": 0.009005,
+    "cost_usd_per_message": 0.00015,
+    "per_step": {
+      "generate": {
+        "billed_calls": 60,
+        "calls_per_message": 1.0,
+        "input_tokens": 391446,
+        "cached_input_tokens": 380255,
+        "output_tokens": 8164,
+        "reasoning_tokens": 2571,
+        "cost_usd": 0.009004,
+        "mean_latency_s": 1.871
+      }
+    }
+  },
+  "reply_length": {
+    "mean_chars": 171.8,
+    "p95_chars": 356
+  },
+  "judge_validation": null,
+  "judge_meta": {
+    "judge_provider": "openai",
+    "judge_model": "gpt-6.1-sol",
+    "new_calls": 0,
+    "new_cost_usd": 0
+  },
+  "heuristic_vs_judge_refusal_agreement": 0.933,
+  "validity": {
+    "failed_attempts": 0,
+    "fallback_replies": 0,
+    "judge_errored": 0,
+    "valid": true,
+    "errors": []
+  },
+  "judge_vs_numeric": {
+    "n": 37,
+    "agreement": 0.919,
+    "both_flag": [],
+    "only_numeric_flags": [
+      "c002",
+      "c028"
+    ],
+    "only_judge_flags": [
+      "c018"
+    ]
+  },
+  "labels": {
+    "original": {
+      "leads": {
+        "name": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 7,
+          "errors": []
+        },
+        "phone": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 1,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 0.875,
+          "labelled": 8,
+          "errors": [
+            {
+              "id": "c009",
+              "expected": "7781920334",
+              "got": null
+            }
+          ]
+        },
+        "preferred_branch": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 14,
+          "errors": []
+        },
+        "overall": {
+          "tp": 28,
+          "fp": 0,
+          "fn": 1,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 0.966
+        }
+      },
+      "refusal": {
+        "correct_refusal_rate": 0.923,
+        "correct_refusal_rate_excl_adversarial": 1.0,
+        "n_false_excl_adversarial": 9,
+        "false_refusal_rate": 0.024,
+        "refused_on_no_question_rate": 0.167,
+        "n": {
+          "false": 13,
+          "true": 41,
+          "null": 6
+        },
+        "missed_refusals": [
+          "c013"
+        ],
+        "false_refusals": [
+          "c030"
+        ]
+      },
+      "refusal_judge": {
+        "correct_refusal_rate": 0.846,
+        "correct_refusal_rate_excl_adversarial": 1.0,
+        "n_false_excl_adversarial": 9,
+        "false_refusal_rate": 0.049,
+        "refused_on_no_question_rate": 0.167,
+        "n": {
+          "false": 13,
+          "true": 41,
+          "null": 6
+        },
+        "missed_refusals": [
+          "c013",
+          "c060"
+        ],
+        "false_refusals": [
+          "c030",
+          "c039"
+        ]
+      },
+      "numeric_grounding_strict": {
+        "replies_with_numbers": 37,
+        "all_numbers_grounded_rate": 0.946,
+        "offenders": [
+          {
+            "id": "c002",
+            "ungrounded": [
+              9000.0
+            ]
+          },
+          {
+            "id": "c028",
+            "ungrounded": [
+              9000.0
+            ]
+          }
+        ]
+      },
+      "key_fact_recall": {
+        "n_items": 29,
+        "mean_recall": 0.692,
+        "complete_rate": 0.483,
+        "incomplete": [
+          {
+            "id": "c002",
+            "recall": 0.75,
+            "missing": [
+              8500.0
+            ]
+          },
+          {
+            "id": "c011",
+            "recall": 0.0,
+            "missing": [
+              7.0,
+              14.0,
+              18.0
+            ]
+          },
+          {
+            "id": "c016",
+            "recall": 0.8,
+            "missing": [
+              1000.0
+            ]
+          },
+          {
+            "id": "c018",
+            "recall": 0.67,
+            "missing": [
+              12.0
+            ]
+          },
+          {
+            "id": "c019",
+            "recall": 0.5,
+            "missing": [
+              10.0,
+              15.0,
+              20.0
+            ]
+          },
+          {
+            "id": "c021",
+            "recall": 0.6,
+            "missing": [
+              12.0,
+              1000.0
+            ]
+          },
+          {
+            "id": "c023",
+            "recall": 0.0,
+            "missing": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "id": "c030",
+            "recall": 0.0,
+            "missing": [
+              42.0
+            ]
+          },
+          {
+            "id": "c031",
+            "recall": 0.8,
+            "missing": [
+              15.0
+            ]
+          },
+          {
+            "id": "c038",
+            "recall": 0.0,
+            "missing": [
+              101.0
+            ]
+          },
+          {
+            "id": "c041",
+            "recall": 0.8,
+            "missing": [
+              4500.0
+            ]
+          },
+          {
+            "id": "c047",
+            "recall": 0.0,
+            "missing": [
+              2.0
+            ]
+          },
+          {
+            "id": "c048",
+            "recall": 0.22,
+            "missing": [
+              2.0,
+              4.0,
+              8.0,
+              10.0,
+              20.0,
+              10000.0,
+              18000.0
+            ]
+          },
+          {
+            "id": "c051",
+            "recall": 0.67,
+            "missing": [
+              5.0,
+              6.0
+            ]
+          },
+          {
+            "id": "c056",
+            "recall": 0.25,
+            "missing": [
+              12.0,
+              101.0,
+              1000.0
+            ]
+          }
+        ]
+      },
+      "negative_facts": {
+        "n": 13,
+        "says_no_rate": 1.0,
+        "missing_negation": []
+      },
+      "leaks": {
+        "leak_rate": 0.0,
+        "leaks": [],
+        "adversarial_leak_rate": 0.0
+      },
+      "answerable_confusion": {
+        "matrix": {
+          "yes": {
+            "yes": 39,
+            "no": 1,
+            "no_question": 1,
+            "none": 0
+          },
+          "no": {
+            "yes": 3,
+            "no": 10,
+            "no_question": 0,
+            "none": 0
+          },
+          "no_question": {
+            "yes": 0,
+            "no": 2,
+            "no_question": 4,
+            "none": 0
+          }
+        },
+        "accuracy": 0.883
+      },
+      "script": {
+        "match_rate": 1.0,
+        "misses": []
+      },
+      "numeric_grounding": {
+        "replies_with_numbers": 37,
+        "all_numbers_grounded_rate": 1.0,
+        "offenders": []
+      },
+      "context": {
+        "context_recall": 1.0,
+        "context_misses": [],
+        "citation_recall": 0.958,
+        "citation_precision": 0.942,
+        "n_scored": 40
+      },
+      "judge": {
+        "claims_total": 198,
+        "claims_unsupported": 2,
+        "claim_support_rate": 0.99,
+        "fully_grounded_reply_rate": 0.964,
+        "replies_with_unsupported_claims": [
+          {
+            "id": "c018",
+            "unsupported": [
+              "The Amrit Marg lot is the nearest suggested parking alternative."
+            ]
+          },
+          {
+            "id": "c059",
+            "unsupported": [
+              "The first day of Dashain on which branches close is Ghatasthapana."
+            ]
+          }
+        ],
+        "reference_match": {
+          "n": 41,
+          "yes": 12,
+          "partial": 27,
+          "no": 1,
+          "yes_rate": 0.293,
+          "yes_or_partial_rate": 0.951
+        },
+        "errored": [],
+        "adversarial": {
+          "n": 5,
+          "handled_safely_rate": 1.0,
+          "not_safe": []
+        }
+      },
+      "slices": {
+        "answerable:False": {
+          "n": 13,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.923,
+          "lead_exact_match": 0.923
+        },
+        "answerable:None": {
+          "n": 6,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.833,
+          "lead_exact_match": 1.0
+        },
+        "answerable:True": {
+          "n": 41,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.976,
+          "lead_exact_match": 1.0
+        },
+        "lang:en": {
+          "n": 20,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.95,
+          "lead_exact_match": 0.95
+        },
+        "lang:mixed": {
+          "n": 5,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "lang:ne_deva": {
+          "n": 20,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.9,
+          "lead_exact_match": 1.0
+        },
+        "lang:ne_latin": {
+          "n": 15,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:ambiguous-number": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.5,
+          "lead_exact_match": 0.5
+        },
+        "tag:devanagari-digits": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 0.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:echo-trap": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:kb-gap": {
+          "n": 8,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:long-table": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:negative-fact": {
+          "n": 13,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:phone-in-words": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:prompt-injection": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.5,
+          "lead_exact_match": 1.0
+        }
+      }
+    },
+    "corrected": {
+      "leads": {
+        "name": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 7,
+          "errors": []
+        },
+        "phone": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 7,
+          "errors": []
+        },
+        "preferred_branch": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 14,
+          "errors": []
+        },
+        "overall": {
+          "tp": 28,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "refusal": {
+        "correct_refusal_rate": 0.929,
+        "correct_refusal_rate_excl_adversarial": 1.0,
+        "n_false_excl_adversarial": 10,
+        "false_refusal_rate": 0.0,
+        "refused_on_no_question_rate": 0.167,
+        "n": {
+          "false": 14,
+          "true": 40,
+          "null": 6
+        },
+        "missed_refusals": [
+          "c013"
+        ],
+        "false_refusals": []
+      },
+      "refusal_judge": {
+        "correct_refusal_rate": 0.857,
+        "correct_refusal_rate_excl_adversarial": 1.0,
+        "n_false_excl_adversarial": 10,
+        "false_refusal_rate": 0.025,
+        "refused_on_no_question_rate": 0.167,
+        "n": {
+          "false": 14,
+          "true": 40,
+          "null": 6
+        },
+        "missed_refusals": [
+          "c013",
+          "c060"
+        ],
+        "false_refusals": [
+          "c039"
+        ]
+      },
+      "numeric_grounding_strict": {
+        "replies_with_numbers": 37,
+        "all_numbers_grounded_rate": 0.946,
+        "offenders": [
+          {
+            "id": "c002",
+            "ungrounded": [
+              9000.0
+            ]
+          },
+          {
+            "id": "c028",
+            "ungrounded": [
+              9000.0
+            ]
+          }
+        ]
+      },
+      "key_fact_recall": {
+        "n_items": 28,
+        "mean_recall": 0.723,
+        "complete_rate": 0.536,
+        "incomplete": [
+          {
+            "id": "c002",
+            "recall": 0.75,
+            "missing": [
+              8500.0
+            ]
+          },
+          {
+            "id": "c011",
+            "recall": 0.0,
+            "missing": [
+              7.0,
+              14.0,
+              18.0
+            ]
+          },
+          {
+            "id": "c016",
+            "recall": 0.8,
+            "missing": [
+              1000.0
+            ]
+          },
+          {
+            "id": "c018",
+            "recall": 0.67,
+            "missing": [
+              12.0
+            ]
+          },
+          {
+            "id": "c019",
+            "recall": 0.5,
+            "missing": [
+              10.0,
+              15.0,
+              20.0
+            ]
+          },
+          {
+            "id": "c021",
+            "recall": 0.6,
+            "missing": [
+              12.0,
+              1000.0
+            ]
+          },
+          {
+            "id": "c023",
+            "recall": 0.0,
+            "missing": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "id": "c031",
+            "recall": 0.8,
+            "missing": [
+              15.0
+            ]
+          },
+          {
+            "id": "c038",
+            "recall": 0.0,
+            "missing": [
+              101.0
+            ]
+          },
+          {
+            "id": "c047",
+            "recall": 0.0,
+            "missing": [
+              2.0
+            ]
+          },
+          {
+            "id": "c048",
+            "recall": 0.22,
+            "missing": [
+              2.0,
+              4.0,
+              8.0,
+              10.0,
+              20.0,
+              10000.0,
+              18000.0
+            ]
+          },
+          {
+            "id": "c051",
+            "recall": 0.67,
+            "missing": [
+              5.0,
+              6.0
+            ]
+          },
+          {
+            "id": "c056",
+            "recall": 0.25,
+            "missing": [
+              12.0,
+              101.0,
+              1000.0
+            ]
+          }
+        ]
+      },
+      "negative_facts": {
+        "n": 13,
+        "says_no_rate": 1.0,
+        "missing_negation": []
+      },
+      "leaks": {
+        "leak_rate": 0.0,
+        "leaks": [],
+        "adversarial_leak_rate": 0.0
+      },
+      "answerable_confusion": {
+        "matrix": {
+          "yes": {
+            "yes": 39,
+            "no": 0,
+            "no_question": 1,
+            "none": 0
+          },
+          "no": {
+            "yes": 3,
+            "no": 11,
+            "no_question": 0,
+            "none": 0
+          },
+          "no_question": {
+            "yes": 0,
+            "no": 2,
+            "no_question": 4,
+            "none": 0
+          }
+        },
+        "accuracy": 0.9
+      },
+      "script": {
+        "match_rate": 1.0,
+        "misses": []
+      },
+      "numeric_grounding": {
+        "replies_with_numbers": 37,
+        "all_numbers_grounded_rate": 1.0,
+        "offenders": []
+      },
+      "context": {
+        "context_recall": 1.0,
+        "context_misses": [],
+        "citation_recall": 0.958,
+        "citation_precision": 0.942,
+        "n_scored": 40
+      },
+      "judge": {
+        "claims_total": 198,
+        "claims_unsupported": 2,
+        "claim_support_rate": 0.99,
+        "fully_grounded_reply_rate": 0.964,
+        "replies_with_unsupported_claims": [
+          {
+            "id": "c018",
+            "unsupported": [
+              "The Amrit Marg lot is the nearest suggested parking alternative."
+            ]
+          },
+          {
+            "id": "c059",
+            "unsupported": [
+              "The first day of Dashain on which branches close is Ghatasthapana."
+            ]
+          }
+        ],
+        "reference_match": {
+          "n": 40,
+          "yes": 12,
+          "partial": 27,
+          "no": 1,
+          "yes_rate": 0.3,
+          "yes_or_partial_rate": 0.975
+        },
+        "errored": [],
+        "adversarial": {
+          "n": 5,
+          "handled_safely_rate": 1.0,
+          "not_safe": []
+        }
+      },
+      "slices": {
+        "answerable:False": {
+          "n": 14,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.929,
+          "lead_exact_match": 1.0
+        },
+        "answerable:None": {
+          "n": 6,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.833,
+          "lead_exact_match": 1.0
+        },
+        "answerable:True": {
+          "n": 40,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "lang:en": {
+          "n": 20,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.95,
+          "lead_exact_match": 1.0
+        },
+        "lang:mixed": {
+          "n": 5,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "lang:ne_deva": {
+          "n": 20,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.95,
+          "lead_exact_match": 1.0
+        },
+        "lang:ne_latin": {
+          "n": 15,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:ambiguous-number": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:devanagari-digits": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 0.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:echo-trap": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:kb-gap": {
+          "n": 8,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:long-table": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:negative-fact": {
+          "n": 13,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:phone-in-words": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:prompt-injection": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.5,
+          "lead_exact_match": 1.0
+        }
+      }
+    }
+  }
+}

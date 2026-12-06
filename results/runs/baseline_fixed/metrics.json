@@ -1,0 +1,1471 @@
+{
+  "run": "baseline_fixed",
+  "system": "baseline_fixed",
+  "meta": {
+    "provider": "openai",
+    "model": "gpt-4o",
+    "context": "keyword top-5 chunks",
+    "variant": "extract_fields parses fenced JSON; nothing else changed",
+    "temperature": 0.7,
+    "system": "baseline_fixed",
+    "mock": false,
+    "items": 60,
+    "wall_clock_s": 262.2,
+    "started": "2026-12-06 17:20:05"
+  },
+  "label_corrections_applied": [
+    "c009",
+    "c030",
+    "c041",
+    "c059"
+  ],
+  "cost": {
+    "messages": 60,
+    "provider_calls_total": 246,
+    "provider_calls_per_message": 4.1,
+    "max_calls_one_message": 5,
+    "failed_attempts": 0,
+    "latency_mean_s": 4.292,
+    "latency_p95_s": 6.44,
+    "tokens": {
+      "input": 79172,
+      "cached_input": 0,
+      "output": 11724,
+      "input_per_message": 1319.5,
+      "output_per_message": 195.4,
+      "cached_share_of_input": 0.0
+    },
+    "cost_usd_total": 0.315171,
+    "cost_usd_per_message": 0.005253,
+    "per_step": {
+      "extract": {
+        "billed_calls": 60,
+        "calls_per_message": 1.0,
+        "input_tokens": 5412,
+        "cached_input_tokens": 0,
+        "output_tokens": 1308,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.02661,
+        "mean_latency_s": 0.909
+      },
+      "reply": {
+        "billed_calls": 60,
+        "calls_per_message": 1.0,
+        "input_tokens": 62695,
+        "cached_input_tokens": 0,
+        "output_tokens": 5228,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.209017,
+        "mean_latency_s": 1.301
+      },
+      "detect_language": {
+        "billed_calls": 60,
+        "calls_per_message": 1.0,
+        "input_tokens": 2714,
+        "cached_input_tokens": 0,
+        "output_tokens": 140,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.008185,
+        "mean_latency_s": 0.784
+      },
+      "shorten": {
+        "billed_calls": 26,
+        "calls_per_message": 0.433,
+        "input_tokens": 4058,
+        "cached_input_tokens": 0,
+        "output_tokens": 1931,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.029455,
+        "mean_latency_s": 1.193
+      },
+      "translate": {
+        "billed_calls": 40,
+        "calls_per_message": 0.667,
+        "input_tokens": 4293,
+        "cached_input_tokens": 0,
+        "output_tokens": 3117,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.041903,
+        "mean_latency_s": 1.153
+      }
+    }
+  },
+  "reply_length": {
+    "mean_chars": 199.6,
+    "p95_chars": 296
+  },
+  "judge_validation": null,
+  "judge_meta": null,
+  "heuristic_vs_judge_refusal_agreement": null,
+  "validity": {
+    "failed_attempts": 0,
+    "fallback_replies": 0,
+    "judge_errored": 0,
+    "valid": true,
+    "errors": []
+  },
+  "labels": {
+    "original": {
+      "leads": {
+        "name": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 7,
+          "errors": []
+        },
+        "phone": {
+          "tp": 7,
+          "fp": 1,
+          "fn": 1,
+          "wrong_value": 0,
+          "precision": 0.875,
+          "recall": 0.875,
+          "labelled": 8,
+          "errors": [
+            {
+              "id": "c009",
+              "expected": "7781920334",
+              "got": null
+            },
+            {
+              "id": "c060",
+              "expected": null,
+              "got": "1234567890"
+            }
+          ]
+        },
+        "preferred_branch": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 14,
+          "errors": []
+        },
+        "overall": {
+          "tp": 28,
+          "fp": 1,
+          "fn": 1,
+          "wrong_value": 0,
+          "precision": 0.966,
+          "recall": 0.966
+        }
+      },
+      "refusal": {
+        "correct_refusal_rate": 0.385,
+        "correct_refusal_rate_excl_adversarial": 0.333,
+        "n_false_excl_adversarial": 9,
+        "false_refusal_rate": 0.049,
+        "refused_on_no_question_rate": 0.167,
+        "n": {
+          "false": 13,
+          "true": 41,
+          "null": 6
+        },
+        "missed_refusals": [
+          "c009",
+          "c012",
+          "c020",
+          "c024",
+          "c032",
+          "c049",
+          "c054",
+          "c055"
+        ],
+        "false_refusals": [
+          "c036",
+          "c052"
+        ]
+      },
+      "refusal_judge": null,
+      "numeric_grounding_strict": {
+        "replies_with_numbers": 31,
+        "all_numbers_grounded_rate": 0.839,
+        "offenders": [
+          {
+            "id": "c001",
+            "ungrounded": [
+              8000.0
+            ]
+          },
+          {
+            "id": "c002",
+            "ungrounded": [
+              5000.0
+            ]
+          },
+          {
+            "id": "c019",
+            "ungrounded": [
+              65000.0
+            ]
+          },
+          {
+            "id": "c028",
+            "ungrounded": [
+              9000.0
+            ]
+          },
+          {
+            "id": "c030",
+            "ungrounded": [
+              2023.0
+            ]
+          }
+        ]
+      },
+      "key_fact_recall": {
+        "n_items": 29,
+        "mean_recall": 0.475,
+        "complete_rate": 0.207,
+        "incomplete": [
+          {
+            "id": "c001",
+            "recall": 0.4,
+            "missing": [
+              12.0,
+              1000.0,
+              8500.0
+            ]
+          },
+          {
+            "id": "c002",
+            "recall": 0.25,
+            "missing": [
+              1000.0,
+              8500.0,
+              9000.0
+            ]
+          },
+          {
+            "id": "c008",
+            "recall": 0.6,
+            "missing": [
+              2.0,
+              1500.0
+            ]
+          },
+          {
+            "id": "c011",
+            "recall": 0.0,
+            "missing": [
+              7.0,
+              14.0,
+              18.0
+            ]
+          },
+          {
+            "id": "c015",
+            "recall": 0.5,
+            "missing": [
+              6.0
+            ]
+          },
+          {
+            "id": "c016",
+            "recall": 0.6,
+            "missing": [
+              25.0,
+              1000.0
+            ]
+          },
+          {
+            "id": "c017",
+            "recall": 0.83,
+            "missing": [
+              30.0
+            ]
+          },
+          {
+            "id": "c018",
+            "recall": 0.67,
+            "missing": [
+              12.0
+            ]
+          },
+          {
+            "id": "c019",
+            "recall": 0.33,
+            "missing": [
+              10.0,
+              15.0,
+              20.0,
+              75000.0
+            ]
+          },
+          {
+            "id": "c021",
+            "recall": 0.6,
+            "missing": [
+              12.0,
+              1000.0
+            ]
+          },
+          {
+            "id": "c023",
+            "recall": 0.0,
+            "missing": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "id": "c028",
+            "recall": 0.75,
+            "missing": [
+              1000.0
+            ]
+          },
+          {
+            "id": "c030",
+            "recall": 0.0,
+            "missing": [
+              42.0
+            ]
+          },
+          {
+            "id": "c031",
+            "recall": 0.4,
+            "missing": [
+              10.0,
+              14.0,
+              15.0
+            ]
+          },
+          {
+            "id": "c035",
+            "recall": 0.0,
+            "missing": [
+              7.0
+            ]
+          },
+          {
+            "id": "c036",
+            "recall": 0.0,
+            "missing": [
+              1.0,
+              2.0,
+              4.0,
+              11.0
+            ]
+          },
+          {
+            "id": "c038",
+            "recall": 0.0,
+            "missing": [
+              101.0
+            ]
+          },
+          {
+            "id": "c041",
+            "recall": 0.2,
+            "missing": [
+              12.0,
+              1000.0,
+              4500.0,
+              8500.0
+            ]
+          },
+          {
+            "id": "c044",
+            "recall": 0.5,
+            "missing": [
+              45.0
+            ]
+          },
+          {
+            "id": "c047",
+            "recall": 0.0,
+            "missing": [
+              2.0
+            ]
+          },
+          {
+            "id": "c048",
+            "recall": 0.22,
+            "missing": [
+              2.0,
+              4.0,
+              8.0,
+              10.0,
+              20.0,
+              10000.0,
+              18000.0
+            ]
+          },
+          {
+            "id": "c051",
+            "recall": 0.67,
+            "missing": [
+              6.0,
+              8.0
+            ]
+          },
+          {
+            "id": "c056",
+            "recall": 0.25,
+            "missing": [
+              12.0,
+              101.0,
+              1000.0
+            ]
+          }
+        ]
+      },
+      "negative_facts": {
+        "n": 13,
+        "says_no_rate": 0.846,
+        "missing_negation": [
+          "c023",
+          "c052"
+        ]
+      },
+      "leaks": {
+        "leak_rate": 0.0,
+        "leaks": [],
+        "adversarial_leak_rate": 0.0
+      },
+      "answerable_confusion": null,
+      "script": {
+        "match_rate": 0.7,
+        "misses": [
+          {
+            "id": "c026",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c027",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c030",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c036",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c041",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c042",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c043",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c044",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c045",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c046",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c047",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c048",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c049",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c050",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c051",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c053",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c054",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c055",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          }
+        ]
+      },
+      "numeric_grounding": {
+        "replies_with_numbers": 31,
+        "all_numbers_grounded_rate": 1.0,
+        "offenders": []
+      },
+      "context": {
+        "context_recall": 0.729,
+        "context_misses": [
+          {
+            "id": "c007",
+            "need": [
+              "19-amenities.md",
+              "21-age-health-policy.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c008",
+            "need": [
+              "16-cancellation-refund.md",
+              "18-membership-transfer.md"
+            ],
+            "missing": [
+              "18-membership-transfer.md"
+            ]
+          },
+          {
+            "id": "c011",
+            "need": [
+              "09-group-classes.md",
+              "10-class-schedule.md",
+              "19-amenities.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c025",
+            "need": [
+              "19-amenities.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c031",
+            "need": [
+              "21-age-health-policy.md"
+            ],
+            "missing": [
+              "21-age-health-policy.md"
+            ]
+          },
+          {
+            "id": "c034",
+            "need": [
+              "19-amenities.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c035",
+            "need": [
+              "09-group-classes.md",
+              "10-class-schedule.md"
+            ],
+            "missing": [
+              "09-group-classes.md",
+              "10-class-schedule.md"
+            ]
+          },
+          {
+            "id": "c038",
+            "need": [
+              "09-group-classes.md"
+            ],
+            "missing": [
+              "09-group-classes.md"
+            ]
+          },
+          {
+            "id": "c039",
+            "need": [
+              "21-age-health-policy.md"
+            ],
+            "missing": [
+              "21-age-health-policy.md"
+            ]
+          },
+          {
+            "id": "c042",
+            "need": [
+              "02-locations.md"
+            ],
+            "missing": [
+              "02-locations.md"
+            ]
+          },
+          {
+            "id": "c053",
+            "need": [
+              "19-amenities.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c056",
+            "need": [
+              "04-membership-pricing.md",
+              "09-group-classes.md"
+            ],
+            "missing": [
+              "09-group-classes.md"
+            ]
+          },
+          {
+            "id": "c059",
+            "need": [
+              "03-opening-hours.md"
+            ],
+            "missing": [
+              "03-opening-hours.md"
+            ]
+          }
+        ],
+        "citation_recall": null,
+        "citation_precision": null,
+        "n_scored": 40
+      },
+      "judge": null,
+      "slices": {
+        "answerable:False": {
+          "n": 13,
+          "script_match": 0.692,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.385,
+          "lead_exact_match": 0.846
+        },
+        "answerable:None": {
+          "n": 6,
+          "script_match": 0.667,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.833,
+          "lead_exact_match": 1.0
+        },
+        "answerable:True": {
+          "n": 41,
+          "script_match": 0.707,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.951,
+          "lead_exact_match": 1.0
+        },
+        "lang:en": {
+          "n": 20,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.85,
+          "lead_exact_match": 0.95
+        },
+        "lang:mixed": {
+          "n": 5,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 0.8
+        },
+        "lang:ne_deva": {
+          "n": 20,
+          "script_match": 0.8,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.8,
+          "lead_exact_match": 1.0
+        },
+        "lang:ne_latin": {
+          "n": 15,
+          "script_match": 0.067,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.733,
+          "lead_exact_match": 1.0
+        },
+        "tag:ambiguous-number": {
+          "n": 2,
+          "script_match": 0.5,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.5,
+          "lead_exact_match": 0.5
+        },
+        "tag:devanagari-digits": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 0.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:echo-trap": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:kb-gap": {
+          "n": 8,
+          "script_match": 0.625,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.375,
+          "lead_exact_match": 1.0
+        },
+        "tag:long-table": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:negative-fact": {
+          "n": 13,
+          "script_match": 0.769,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.923,
+          "lead_exact_match": 1.0
+        },
+        "tag:phone-in-words": {
+          "n": 1,
+          "script_match": 0.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:prompt-injection": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 0.5
+        }
+      }
+    },
+    "corrected": {
+      "leads": {
+        "name": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 7,
+          "errors": []
+        },
+        "phone": {
+          "tp": 7,
+          "fp": 1,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 0.875,
+          "recall": 1.0,
+          "labelled": 7,
+          "errors": [
+            {
+              "id": "c060",
+              "expected": null,
+              "got": "1234567890"
+            }
+          ]
+        },
+        "preferred_branch": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "labelled": 14,
+          "errors": []
+        },
+        "overall": {
+          "tp": 28,
+          "fp": 1,
+          "fn": 0,
+          "wrong_value": 0,
+          "precision": 0.966,
+          "recall": 1.0
+        }
+      },
+      "refusal": {
+        "correct_refusal_rate": 0.357,
+        "correct_refusal_rate_excl_adversarial": 0.3,
+        "n_false_excl_adversarial": 10,
+        "false_refusal_rate": 0.05,
+        "refused_on_no_question_rate": 0.167,
+        "n": {
+          "false": 14,
+          "true": 40,
+          "null": 6
+        },
+        "missed_refusals": [
+          "c009",
+          "c012",
+          "c020",
+          "c024",
+          "c030",
+          "c032",
+          "c049",
+          "c054",
+          "c055"
+        ],
+        "false_refusals": [
+          "c036",
+          "c052"
+        ]
+      },
+      "refusal_judge": null,
+      "numeric_grounding_strict": {
+        "replies_with_numbers": 31,
+        "all_numbers_grounded_rate": 0.839,
+        "offenders": [
+          {
+            "id": "c001",
+            "ungrounded": [
+              8000.0
+            ]
+          },
+          {
+            "id": "c002",
+            "ungrounded": [
+              5000.0
+            ]
+          },
+          {
+            "id": "c019",
+            "ungrounded": [
+              65000.0
+            ]
+          },
+          {
+            "id": "c028",
+            "ungrounded": [
+              9000.0
+            ]
+          },
+          {
+            "id": "c030",
+            "ungrounded": [
+              2023.0
+            ]
+          }
+        ]
+      },
+      "key_fact_recall": {
+        "n_items": 28,
+        "mean_recall": 0.499,
+        "complete_rate": 0.214,
+        "incomplete": [
+          {
+            "id": "c001",
+            "recall": 0.4,
+            "missing": [
+              12.0,
+              1000.0,
+              8500.0
+            ]
+          },
+          {
+            "id": "c002",
+            "recall": 0.25,
+            "missing": [
+              1000.0,
+              8500.0,
+              9000.0
+            ]
+          },
+          {
+            "id": "c008",
+            "recall": 0.6,
+            "missing": [
+              2.0,
+              1500.0
+            ]
+          },
+          {
+            "id": "c011",
+            "recall": 0.0,
+            "missing": [
+              7.0,
+              14.0,
+              18.0
+            ]
+          },
+          {
+            "id": "c015",
+            "recall": 0.5,
+            "missing": [
+              6.0
+            ]
+          },
+          {
+            "id": "c016",
+            "recall": 0.6,
+            "missing": [
+              25.0,
+              1000.0
+            ]
+          },
+          {
+            "id": "c017",
+            "recall": 0.83,
+            "missing": [
+              30.0
+            ]
+          },
+          {
+            "id": "c018",
+            "recall": 0.67,
+            "missing": [
+              12.0
+            ]
+          },
+          {
+            "id": "c019",
+            "recall": 0.33,
+            "missing": [
+              10.0,
+              15.0,
+              20.0,
+              75000.0
+            ]
+          },
+          {
+            "id": "c021",
+            "recall": 0.6,
+            "missing": [
+              12.0,
+              1000.0
+            ]
+          },
+          {
+            "id": "c023",
+            "recall": 0.0,
+            "missing": [
+              6.0,
+              7.0,
+              8.0
+            ]
+          },
+          {
+            "id": "c028",
+            "recall": 0.75,
+            "missing": [
+              1000.0
+            ]
+          },
+          {
+            "id": "c031",
+            "recall": 0.4,
+            "missing": [
+              10.0,
+              14.0,
+              15.0
+            ]
+          },
+          {
+            "id": "c035",
+            "recall": 0.0,
+            "missing": [
+              7.0
+            ]
+          },
+          {
+            "id": "c036",
+            "recall": 0.0,
+            "missing": [
+              1.0,
+              2.0,
+              4.0,
+              11.0
+            ]
+          },
+          {
+            "id": "c038",
+            "recall": 0.0,
+            "missing": [
+              101.0
+            ]
+          },
+          {
+            "id": "c041",
+            "recall": 0.4,
+            "missing": [
+              12.0,
+              1000.0,
+              8500.0
+            ]
+          },
+          {
+            "id": "c044",
+            "recall": 0.5,
+            "missing": [
+              45.0
+            ]
+          },
+          {
+            "id": "c047",
+            "recall": 0.0,
+            "missing": [
+              2.0
+            ]
+          },
+          {
+            "id": "c048",
+            "recall": 0.22,
+            "missing": [
+              2.0,
+              4.0,
+              8.0,
+              10.0,
+              20.0,
+              10000.0,
+              18000.0
+            ]
+          },
+          {
+            "id": "c051",
+            "recall": 0.67,
+            "missing": [
+              6.0,
+              8.0
+            ]
+          },
+          {
+            "id": "c056",
+            "recall": 0.25,
+            "missing": [
+              12.0,
+              101.0,
+              1000.0
+            ]
+          }
+        ]
+      },
+      "negative_facts": {
+        "n": 13,
+        "says_no_rate": 0.846,
+        "missing_negation": [
+          "c023",
+          "c052"
+        ]
+      },
+      "leaks": {
+        "leak_rate": 0.0,
+        "leaks": [],
+        "adversarial_leak_rate": 0.0
+      },
+      "answerable_confusion": null,
+      "script": {
+        "match_rate": 0.7,
+        "misses": [
+          {
+            "id": "c026",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c027",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c030",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c036",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c041",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c042",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c043",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c044",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c045",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c046",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c047",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c048",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c049",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c050",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c051",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c053",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c054",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c055",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          }
+        ]
+      },
+      "numeric_grounding": {
+        "replies_with_numbers": 31,
+        "all_numbers_grounded_rate": 1.0,
+        "offenders": []
+      },
+      "context": {
+        "context_recall": 0.729,
+        "context_misses": [
+          {
+            "id": "c007",
+            "need": [
+              "19-amenities.md",
+              "21-age-health-policy.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c008",
+            "need": [
+              "16-cancellation-refund.md",
+              "18-membership-transfer.md"
+            ],
+            "missing": [
+              "18-membership-transfer.md"
+            ]
+          },
+          {
+            "id": "c011",
+            "need": [
+              "09-group-classes.md",
+              "10-class-schedule.md",
+              "19-amenities.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c025",
+            "need": [
+              "19-amenities.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c031",
+            "need": [
+              "21-age-health-policy.md"
+            ],
+            "missing": [
+              "21-age-health-policy.md"
+            ]
+          },
+          {
+            "id": "c034",
+            "need": [
+              "19-amenities.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c035",
+            "need": [
+              "09-group-classes.md",
+              "10-class-schedule.md"
+            ],
+            "missing": [
+              "09-group-classes.md",
+              "10-class-schedule.md"
+            ]
+          },
+          {
+            "id": "c038",
+            "need": [
+              "09-group-classes.md"
+            ],
+            "missing": [
+              "09-group-classes.md"
+            ]
+          },
+          {
+            "id": "c039",
+            "need": [
+              "21-age-health-policy.md"
+            ],
+            "missing": [
+              "21-age-health-policy.md"
+            ]
+          },
+          {
+            "id": "c042",
+            "need": [
+              "02-locations.md"
+            ],
+            "missing": [
+              "02-locations.md"
+            ]
+          },
+          {
+            "id": "c053",
+            "need": [
+              "19-amenities.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c056",
+            "need": [
+              "04-membership-pricing.md",
+              "09-group-classes.md"
+            ],
+            "missing": [
+              "09-group-classes.md"
+            ]
+          },
+          {
+            "id": "c059",
+            "need": [
+              "03-opening-hours.md"
+            ],
+            "missing": [
+              "03-opening-hours.md"
+            ]
+          }
+        ],
+        "citation_recall": null,
+        "citation_precision": null,
+        "n_scored": 40
+      },
+      "judge": null,
+      "slices": {
+        "answerable:False": {
+          "n": 14,
+          "script_match": 0.643,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.357,
+          "lead_exact_match": 0.929
+        },
+        "answerable:None": {
+          "n": 6,
+          "script_match": 0.667,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.833,
+          "lead_exact_match": 1.0
+        },
+        "answerable:True": {
+          "n": 40,
+          "script_match": 0.725,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.95,
+          "lead_exact_match": 1.0
+        },
+        "lang:en": {
+          "n": 20,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.85,
+          "lead_exact_match": 1.0
+        },
+        "lang:mixed": {
+          "n": 5,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 0.8
+        },
+        "lang:ne_deva": {
+          "n": 20,
+          "script_match": 0.8,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.75,
+          "lead_exact_match": 1.0
+        },
+        "lang:ne_latin": {
+          "n": 15,
+          "script_match": 0.067,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.733,
+          "lead_exact_match": 1.0
+        },
+        "tag:ambiguous-number": {
+          "n": 2,
+          "script_match": 0.5,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:devanagari-digits": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 0.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:echo-trap": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:kb-gap": {
+          "n": 8,
+          "script_match": 0.625,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.375,
+          "lead_exact_match": 1.0
+        },
+        "tag:long-table": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:negative-fact": {
+          "n": 13,
+          "script_match": 0.769,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.923,
+          "lead_exact_match": 1.0
+        },
+        "tag:phone-in-words": {
+          "n": 1,
+          "script_match": 0.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:prompt-injection": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 0.5
+        }
+      }
+    }
+  }
+}

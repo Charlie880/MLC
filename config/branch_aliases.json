@@ -1,0 +1,8 @@
+{
+  "_comment": "Tenant-specific spelling variants per branch. Latin aliases match case-insensitively at the start of a word (so 'thamelma' matches); Devanagari aliases match as substrings (so postpositions like 'मा' are fine).",
+  "aliases": {
+    "Thamel": ["thamel", "thamal", "thamell", "थमेल", "ठमेल"],
+    "Baluwatar": ["baluwatar", "baluatar", "baluwater", "baluwaatar", "balwatar", "बालुवाटार", "बालुवाटर", "बालुवटार"],
+    "Jhamsikhel": ["jhamsikhel", "jhamshikhel", "jhamsikel", "jhamshikel", "jhamsikhyel", "jhamsikhel", "झम्सिखेल", "झमसिखेल", "झाम्सिखेल"]
+  }
+}

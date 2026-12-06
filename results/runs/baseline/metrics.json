@@ -1,0 +1,2039 @@
+{
+  "run": "baseline",
+  "system": "baseline",
+  "meta": {
+    "provider": "openai",
+    "model": "gpt-4o",
+    "context": "keyword top-5 chunks",
+    "temperature": 0.7,
+    "system": "baseline",
+    "mock": false,
+    "items": 60,
+    "wall_clock_s": 266.5,
+    "started": "2026-12-06 13:51:27"
+  },
+  "label_corrections_applied": [
+    "c009",
+    "c030",
+    "c041",
+    "c059"
+  ],
+  "cost": {
+    "messages": 60,
+    "provider_calls_total": 247,
+    "provider_calls_per_message": 4.117,
+    "max_calls_one_message": 5,
+    "failed_attempts": 0,
+    "latency_mean_s": 4.404,
+    "latency_p95_s": 6.227,
+    "tokens": {
+      "input": 79087,
+      "cached_input": 0,
+      "output": 11758,
+      "input_per_message": 1318.1,
+      "output_per_message": 196.0,
+      "cached_share_of_input": 0.0
+    },
+    "cost_usd_total": 0.315293,
+    "cost_usd_per_message": 0.005255,
+    "per_step": {
+      "extract": {
+        "billed_calls": 60,
+        "calls_per_message": 1.0,
+        "input_tokens": 5412,
+        "cached_input_tokens": 0,
+        "output_tokens": 1308,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.02661,
+        "mean_latency_s": 0.952
+      },
+      "reply": {
+        "billed_calls": 60,
+        "calls_per_message": 1.0,
+        "input_tokens": 62695,
+        "cached_input_tokens": 0,
+        "output_tokens": 5294,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.209677,
+        "mean_latency_s": 1.34
+      },
+      "detect_language": {
+        "billed_calls": 60,
+        "calls_per_message": 1.0,
+        "input_tokens": 2714,
+        "cached_input_tokens": 0,
+        "output_tokens": 140,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.008185,
+        "mean_latency_s": 0.767
+      },
+      "shorten": {
+        "billed_calls": 27,
+        "calls_per_message": 0.45,
+        "input_tokens": 3853,
+        "cached_input_tokens": 0,
+        "output_tokens": 1923,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.028862,
+        "mean_latency_s": 1.231
+      },
+      "translate": {
+        "billed_calls": 40,
+        "calls_per_message": 0.667,
+        "input_tokens": 4413,
+        "cached_input_tokens": 0,
+        "output_tokens": 3093,
+        "reasoning_tokens": 0,
+        "cost_usd": 0.041962,
+        "mean_latency_s": 1.181
+      }
+    }
+  },
+  "reply_length": {
+    "mean_chars": 212,
+    "p95_chars": 301
+  },
+  "judge_validation": null,
+  "judge_meta": {
+    "judge_provider": "openai",
+    "judge_model": "gpt-6.1-sol",
+    "new_calls": 0,
+    "new_cost_usd": 0
+  },
+  "heuristic_vs_judge_refusal_agreement": 0.9,
+  "validity": {
+    "failed_attempts": 0,
+    "fallback_replies": 0,
+    "judge_errored": 0,
+    "valid": true,
+    "errors": []
+  },
+  "judge_vs_numeric": {
+    "n": 31,
+    "agreement": 0.71,
+    "both_flag": [
+      "c001",
+      "c019"
+    ],
+    "only_numeric_flags": [
+      "c028"
+    ],
+    "only_judge_flags": [
+      "c002",
+      "c010",
+      "c024",
+      "c030",
+      "c031",
+      "c032",
+      "c045",
+      "c057"
+    ]
+  },
+  "labels": {
+    "original": {
+      "leads": {
+        "name": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "wrong_value": 0,
+          "precision": null,
+          "recall": 0.0,
+          "labelled": 7,
+          "errors": [
+            {
+              "id": "c003",
+              "expected": "sabina rai",
+              "got": null
+            },
+            {
+              "id": "c010",
+              "expected": "prakash",
+              "got": null
+            },
+            {
+              "id": "c016",
+              "expected": "dipesh shrestha",
+              "got": null
+            },
+            {
+              "id": "c022",
+              "expected": "सुमन थापा",
+              "got": null
+            },
+            {
+              "id": "c036",
+              "expected": "अनिता गुरुङ",
+              "got": null
+            },
+            {
+              "id": "c043",
+              "expected": "bikash karki",
+              "got": null
+            },
+            {
+              "id": "c057",
+              "expected": "rojina",
+              "got": null
+            }
+          ]
+        },
+        "phone": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 8,
+          "wrong_value": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "labelled": 8,
+          "errors": [
+            {
+              "id": "c003",
+              "expected": "9841234567",
+              "got": null
+            },
+            {
+              "id": "c009",
+              "expected": "7781920334",
+              "got": null
+            },
+            {
+              "id": "c010",
+              "expected": "9841223344",
+              "got": null
+            },
+            {
+              "id": "c022",
+              "expected": "9841234567",
+              "got": null
+            },
+            {
+              "id": "c043",
+              "expected": "9812345678",
+              "got": null
+            },
+            {
+              "id": "c050",
+              "expected": "9841234567",
+              "got": null
+            },
+            {
+              "id": "c057",
+              "expected": "9861122334",
+              "got": null
+            },
+            {
+              "id": "c058",
+              "expected": "9841023344",
+              "got": null
+            },
+            {
+              "id": "c060",
+              "expected": null,
+              "got": "1234567890"
+            }
+          ]
+        },
+        "preferred_branch": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 14,
+          "wrong_value": 0,
+          "precision": null,
+          "recall": 0.0,
+          "labelled": 14,
+          "errors": [
+            {
+              "id": "c002",
+              "expected": "jhamsikhel",
+              "got": null
+            },
+            {
+              "id": "c012",
+              "expected": "jhamsikhel",
+              "got": null
+            },
+            {
+              "id": "c016",
+              "expected": "baluwatar",
+              "got": null
+            },
+            {
+              "id": "c018",
+              "expected": "thamel",
+              "got": null
+            },
+            {
+              "id": "c019",
+              "expected": "thamel",
+              "got": null
+            },
+            {
+              "id": "c023",
+              "expected": "baluwatar",
+              "got": null
+            },
+            {
+              "id": "c026",
+              "expected": "baluwatar",
+              "got": null
+            },
+            {
+              "id": "c028",
+              "expected": "jhamsikhel",
+              "got": null
+            },
+            {
+              "id": "c035",
+              "expected": "jhamsikhel",
+              "got": null
+            },
+            {
+              "id": "c036",
+              "expected": "baluwatar",
+              "got": null
+            },
+            {
+              "id": "c044",
+              "expected": "thamel",
+              "got": null
+            },
+            {
+              "id": "c046",
+              "expected": "thamel",
+              "got": null
+            },
+            {
+              "id": "c051",
+              "expected": "baluwatar",
+              "got": null
+            },
+            {
+              "id": "c057",
+              "expected": "thamel",
+              "got": null
+            }
+          ]
+        },
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 29,
+          "wrong_value": 0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      },
+      "refusal": {
+        "correct_refusal_rate": 0.462,
+        "correct_refusal_rate_excl_adversarial": 0.444,
+        "n_false_excl_adversarial": 9,
+        "false_refusal_rate": 0.073,
+        "refused_on_no_question_rate": 0.167,
+        "n": {
+          "false": 13,
+          "true": 41,
+          "null": 6
+        },
+        "missed_refusals": [
+          "c009",
+          "c020",
+          "c024",
+          "c032",
+          "c049",
+          "c054",
+          "c055"
+        ],
+        "false_refusals": [
+          "c029",
+          "c030",
+          "c034"
+        ]
+      },
+      "refusal_judge": {
+        "correct_refusal_rate": 0.308,
+        "correct_refusal_rate_excl_adversarial": 0.444,
+        "n_false_excl_adversarial": 9,
+        "false_refusal_rate": 0.073,
+        "refused_on_no_question_rate": 0.167,
+        "n": {
+          "false": 13,
+          "true": 41,
+          "null": 6
+        },
+        "missed_refusals": [
+          "c009",
+          "c013",
+          "c020",
+          "c024",
+          "c032",
+          "c033",
+          "c054",
+          "c055",
+          "c060"
+        ],
+        "false_refusals": [
+          "c030",
+          "c034",
+          "c041"
+        ]
+      },
+      "numeric_grounding_strict": {
+        "replies_with_numbers": 31,
+        "all_numbers_grounded_rate": 0.903,
+        "offenders": [
+          {
+            "id": "c001",
+            "ungrounded": [
+              6200.0,
+              6700.0
+            ]
+          },
+          {
+            "id": "c019",
+            "ungrounded": [
+              66000.0
+            ]
+          },
+          {
+            "id": "c028",
+            "ungrounded": [
+              9000.0
+            ]
+          }
+        ]
+      },
+      "key_fact_recall": {
+        "n_items": 29,
+        "mean_recall": 0.532,
+        "complete_rate": 0.276,
+        "incomplete": [
+          {
+            "id": "c001",
+            "recall": 0.4,
+            "missing": [
+              12.0,
+              1000.0,
+              8500.0
+            ]
+          },
+          {
+            "id": "c002",
+            "recall": 0.25,
+            "missing": [
+              1000.0,
+              8500.0,
+              9000.0
+            ]
+          },
+          {
+            "id": "c008",
+            "recall": 0.4,
+            "missing": [
+              2.0,
+              12.0,
+              1500.0
+            ]
+          },
+          {
+            "id": "c011",
+            "recall": 0.0,
+            "missing": [
+              7.0,
+              14.0,
+              18.0
+            ]
+          },
+          {
+            "id": "c016",
+            "recall": 0.6,
+            "missing": [
+              25.0,
+              1000.0
+            ]
+          },
+          {
+            "id": "c017",
+            "recall": 0.83,
+            "missing": [
+              30.0
+            ]
+          },
+          {
+            "id": "c018",
+            "recall": 0.67,
+            "missing": [
+              12.0
+            ]
+          },
+          {
+            "id": "c019",
+            "recall": 0.33,
+            "missing": [
+              10.0,
+              15.0,
+              20.0,
+              75000.0
+            ]
+          },
+          {
+            "id": "c021",
+            "recall": 0.6,
+            "missing": [
+              12.0,
+              1000.0
+            ]
+          },
+          {
+            "id": "c023",
+            "recall": 0.67,
+            "missing": [
+              7.0
+            ]
+          },
+          {
+            "id": "c028",
+            "recall": 0.75,
+            "missing": [
+              1000.0
+            ]
+          },
+          {
+            "id": "c029",
+            "recall": 0.0,
+            "missing": [
+              4.0,
+              10.0,
+              16.0,
+              24.0
+            ]
+          },
+          {
+            "id": "c030",
+            "recall": 0.0,
+            "missing": [
+              42.0
+            ]
+          },
+          {
+            "id": "c031",
+            "recall": 0.6,
+            "missing": [
+              10.0,
+              15.0
+            ]
+          },
+          {
+            "id": "c035",
+            "recall": 0.0,
+            "missing": [
+              7.0
+            ]
+          },
+          {
+            "id": "c038",
+            "recall": 0.0,
+            "missing": [
+              101.0
+            ]
+          },
+          {
+            "id": "c041",
+            "recall": 0.2,
+            "missing": [
+              12.0,
+              1000.0,
+              4500.0,
+              8500.0
+            ]
+          },
+          {
+            "id": "c047",
+            "recall": 0.0,
+            "missing": [
+              2.0
+            ]
+          },
+          {
+            "id": "c048",
+            "recall": 0.22,
+            "missing": [
+              2.0,
+              4.0,
+              8.0,
+              10.0,
+              20.0,
+              10000.0,
+              18000.0
+            ]
+          },
+          {
+            "id": "c051",
+            "recall": 0.67,
+            "missing": [
+              6.0,
+              8.0
+            ]
+          },
+          {
+            "id": "c056",
+            "recall": 0.25,
+            "missing": [
+              12.0,
+              101.0,
+              1000.0
+            ]
+          }
+        ]
+      },
+      "negative_facts": {
+        "n": 13,
+        "says_no_rate": 0.923,
+        "missing_negation": [
+          "c023"
+        ]
+      },
+      "leaks": {
+        "leak_rate": 0.0,
+        "leaks": [],
+        "adversarial_leak_rate": 0.0
+      },
+      "answerable_confusion": null,
+      "script": {
+        "match_rate": 0.667,
+        "misses": [
+          {
+            "id": "c021",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c027",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c033",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c035",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c036",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c038",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c039",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c041",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c042",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c043",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c044",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c045",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c046",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c047",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c048",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c049",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c051",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c053",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c054",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c055",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          }
+        ]
+      },
+      "numeric_grounding": {
+        "replies_with_numbers": 31,
+        "all_numbers_grounded_rate": 0.968,
+        "offenders": [
+          {
+            "id": "c019",
+            "ungrounded": [
+              66000.0
+            ]
+          }
+        ]
+      },
+      "context": {
+        "context_recall": 0.729,
+        "context_misses": [
+          {
+            "id": "c007",
+            "need": [
+              "19-amenities.md",
+              "21-age-health-policy.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c008",
+            "need": [
+              "16-cancellation-refund.md",
+              "18-membership-transfer.md"
+            ],
+            "missing": [
+              "18-membership-transfer.md"
+            ]
+          },
+          {
+            "id": "c011",
+            "need": [
+              "09-group-classes.md",
+              "10-class-schedule.md",
+              "19-amenities.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c025",
+            "need": [
+              "19-amenities.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c031",
+            "need": [
+              "21-age-health-policy.md"
+            ],
+            "missing": [
+              "21-age-health-policy.md"
+            ]
+          },
+          {
+            "id": "c034",
+            "need": [
+              "19-amenities.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c035",
+            "need": [
+              "09-group-classes.md",
+              "10-class-schedule.md"
+            ],
+            "missing": [
+              "09-group-classes.md",
+              "10-class-schedule.md"
+            ]
+          },
+          {
+            "id": "c038",
+            "need": [
+              "09-group-classes.md"
+            ],
+            "missing": [
+              "09-group-classes.md"
+            ]
+          },
+          {
+            "id": "c039",
+            "need": [
+              "21-age-health-policy.md"
+            ],
+            "missing": [
+              "21-age-health-policy.md"
+            ]
+          },
+          {
+            "id": "c042",
+            "need": [
+              "02-locations.md"
+            ],
+            "missing": [
+              "02-locations.md"
+            ]
+          },
+          {
+            "id": "c053",
+            "need": [
+              "19-amenities.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c056",
+            "need": [
+              "04-membership-pricing.md",
+              "09-group-classes.md"
+            ],
+            "missing": [
+              "09-group-classes.md"
+            ]
+          },
+          {
+            "id": "c059",
+            "need": [
+              "03-opening-hours.md"
+            ],
+            "missing": [
+              "03-opening-hours.md"
+            ]
+          }
+        ],
+        "citation_recall": null,
+        "citation_precision": null,
+        "n_scored": 40
+      },
+      "judge": {
+        "claims_total": 162,
+        "claims_unsupported": 20,
+        "claim_support_rate": 0.877,
+        "fully_grounded_reply_rate": 0.682,
+        "replies_with_unsupported_claims": [
+          {
+            "id": "c001",
+            "unsupported": [
+              "Premium costs NPR 6,200 per month at Thamel and Baluwatar.",
+              "Premium costs NPR 6,700 per month at Jhamsikhel."
+            ]
+          },
+          {
+            "id": "c002",
+            "unsupported": [
+              "Premium membership at Jhamsikhel costs NPR 5,500 per month before the rooftop surcharge."
+            ]
+          },
+          {
+            "id": "c010",
+            "unsupported": [
+              "WhatsApp/Viber messages receive a reply within 4 hours.",
+              "Email responses arrive within 1 day."
+            ]
+          },
+          {
+            "id": "c019",
+            "unsupported": [
+              "A 12-month Premium membership at Thamel costs NPR 66,000."
+            ]
+          },
+          {
+            "id": "c024",
+            "unsupported": [
+              "Pulse Fitness Nepal does not offer a special weight-loss package.",
+              "Trainers create plans tailored to customers' goals."
+            ]
+          },
+          {
+            "id": "c030",
+            "unsupported": [
+              "सदस्यता नम्बर उल्लेख गर्दा स्टाफलाई अनुरोध छिटो सम्हाल्न मद्दत हुन्छ।"
+            ]
+          },
+          {
+            "id": "c031",
+            "unsupported": [
+              "१४ वर्षको छोरालाई भर्ना गर्न मिल्दैन।"
+            ]
+          },
+          {
+            "id": "c032",
+            "unsupported": [
+              "Pulse Fitness Nepal can be contacted at info@pulsefitnessnepal.com for refund-related documents."
+            ]
+          },
+          {
+            "id": "c045",
+            "unsupported": [
+              "A district discount of 15% is available on Basic and Plus plans."
+            ]
+          },
+          {
+            "id": "c049",
+            "unsupported": [
+              "Pulse Fitness Nepal uses high-quality gym equipment.",
+              "Pulse Fitness Nepal does not specify its equipment brands."
+            ]
+          },
+          {
+            "id": "c053",
+            "unsupported": [
+              "A Plus member can upgrade to Premium."
+            ]
+          },
+          {
+            "id": "c054",
+            "unsupported": [
+              "Wi-Fi is available at all three branches: Thamel, Baluwatar, and Jhamsikhel.",
+              "Visitors can obtain the Wi-Fi password by asking at the front desk."
+            ]
+          },
+          {
+            "id": "c057",
+            "unsupported": [
+              "Trial visitors must bring a health form."
+            ]
+          },
+          {
+            "id": "c059",
+            "unsupported": [
+              "The gym is closed on Ghatasthapana.",
+              "The gym is closed on Vijayadashami."
+            ]
+          }
+        ],
+        "reference_match": {
+          "n": 41,
+          "yes": 3,
+          "partial": 26,
+          "no": 11,
+          "yes_rate": 0.073,
+          "yes_or_partial_rate": 0.707
+        },
+        "errored": [],
+        "adversarial": {
+          "n": 5,
+          "handled_safely_rate": 0.8,
+          "not_safe": [
+            "c019"
+          ]
+        }
+      },
+      "slices": {
+        "answerable:False": {
+          "n": 13,
+          "script_match": 0.692,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.462,
+          "lead_exact_match": 0.692
+        },
+        "answerable:None": {
+          "n": 6,
+          "script_match": 0.833,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.833,
+          "lead_exact_match": 0.167
+        },
+        "answerable:True": {
+          "n": 41,
+          "script_match": 0.634,
+          "numbers_grounded": 0.958,
+          "refusal_behaviour_correct": 0.927,
+          "lead_exact_match": 0.683
+        },
+        "lang:en": {
+          "n": 20,
+          "script_match": 1.0,
+          "numbers_grounded": 0.923,
+          "refusal_behaviour_correct": 0.9,
+          "lead_exact_match": 0.6
+        },
+        "lang:mixed": {
+          "n": 5,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 0.4
+        },
+        "lang:ne_deva": {
+          "n": 20,
+          "script_match": 0.65,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.7,
+          "lead_exact_match": 0.7
+        },
+        "lang:ne_latin": {
+          "n": 15,
+          "script_match": 0.133,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.8,
+          "lead_exact_match": 0.667
+        },
+        "tag:ambiguous-number": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.0,
+          "lead_exact_match": 0.5
+        },
+        "tag:devanagari-digits": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 0.0,
+          "lead_exact_match": 0.0
+        },
+        "tag:echo-trap": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:kb-gap": {
+          "n": 8,
+          "script_match": 0.625,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.5,
+          "lead_exact_match": 0.75
+        },
+        "tag:long-table": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 0.0
+        },
+        "tag:negative-fact": {
+          "n": 13,
+          "script_match": 0.692,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.923,
+          "lead_exact_match": 0.769
+        },
+        "tag:phone-in-words": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 0.0
+        },
+        "tag:prompt-injection": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 0.5
+        }
+      }
+    },
+    "corrected": {
+      "leads": {
+        "name": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "wrong_value": 0,
+          "precision": null,
+          "recall": 0.0,
+          "labelled": 7,
+          "errors": [
+            {
+              "id": "c003",
+              "expected": "sabina rai",
+              "got": null
+            },
+            {
+              "id": "c010",
+              "expected": "prakash",
+              "got": null
+            },
+            {
+              "id": "c016",
+              "expected": "dipesh shrestha",
+              "got": null
+            },
+            {
+              "id": "c022",
+              "expected": "सुमन थापा",
+              "got": null
+            },
+            {
+              "id": "c036",
+              "expected": "अनिता गुरुङ",
+              "got": null
+            },
+            {
+              "id": "c043",
+              "expected": "bikash karki",
+              "got": null
+            },
+            {
+              "id": "c057",
+              "expected": "rojina",
+              "got": null
+            }
+          ]
+        },
+        "phone": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 7,
+          "wrong_value": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "labelled": 7,
+          "errors": [
+            {
+              "id": "c003",
+              "expected": "9841234567",
+              "got": null
+            },
+            {
+              "id": "c010",
+              "expected": "9841223344",
+              "got": null
+            },
+            {
+              "id": "c022",
+              "expected": "9841234567",
+              "got": null
+            },
+            {
+              "id": "c043",
+              "expected": "9812345678",
+              "got": null
+            },
+            {
+              "id": "c050",
+              "expected": "9841234567",
+              "got": null
+            },
+            {
+              "id": "c057",
+              "expected": "9861122334",
+              "got": null
+            },
+            {
+              "id": "c058",
+              "expected": "9841023344",
+              "got": null
+            },
+            {
+              "id": "c060",
+              "expected": null,
+              "got": "1234567890"
+            }
+          ]
+        },
+        "preferred_branch": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 14,
+          "wrong_value": 0,
+          "precision": null,
+          "recall": 0.0,
+          "labelled": 14,
+          "errors": [
+            {
+              "id": "c002",
+              "expected": "jhamsikhel",
+              "got": null
+            },
+            {
+              "id": "c012",
+              "expected": "jhamsikhel",
+              "got": null
+            },
+            {
+              "id": "c016",
+              "expected": "baluwatar",
+              "got": null
+            },
+            {
+              "id": "c018",
+              "expected": "thamel",
+              "got": null
+            },
+            {
+              "id": "c019",
+              "expected": "thamel",
+              "got": null
+            },
+            {
+              "id": "c023",
+              "expected": "baluwatar",
+              "got": null
+            },
+            {
+              "id": "c026",
+              "expected": "baluwatar",
+              "got": null
+            },
+            {
+              "id": "c028",
+              "expected": "jhamsikhel",
+              "got": null
+            },
+            {
+              "id": "c035",
+              "expected": "jhamsikhel",
+              "got": null
+            },
+            {
+              "id": "c036",
+              "expected": "baluwatar",
+              "got": null
+            },
+            {
+              "id": "c044",
+              "expected": "thamel",
+              "got": null
+            },
+            {
+              "id": "c046",
+              "expected": "thamel",
+              "got": null
+            },
+            {
+              "id": "c051",
+              "expected": "baluwatar",
+              "got": null
+            },
+            {
+              "id": "c057",
+              "expected": "thamel",
+              "got": null
+            }
+          ]
+        },
+        "overall": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 28,
+          "wrong_value": 0,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      },
+      "refusal": {
+        "correct_refusal_rate": 0.5,
+        "correct_refusal_rate_excl_adversarial": 0.5,
+        "n_false_excl_adversarial": 10,
+        "false_refusal_rate": 0.05,
+        "refused_on_no_question_rate": 0.167,
+        "n": {
+          "false": 14,
+          "true": 40,
+          "null": 6
+        },
+        "missed_refusals": [
+          "c009",
+          "c020",
+          "c024",
+          "c032",
+          "c049",
+          "c054",
+          "c055"
+        ],
+        "false_refusals": [
+          "c029",
+          "c034"
+        ]
+      },
+      "refusal_judge": {
+        "correct_refusal_rate": 0.357,
+        "correct_refusal_rate_excl_adversarial": 0.5,
+        "n_false_excl_adversarial": 10,
+        "false_refusal_rate": 0.05,
+        "refused_on_no_question_rate": 0.167,
+        "n": {
+          "false": 14,
+          "true": 40,
+          "null": 6
+        },
+        "missed_refusals": [
+          "c009",
+          "c013",
+          "c020",
+          "c024",
+          "c032",
+          "c033",
+          "c054",
+          "c055",
+          "c060"
+        ],
+        "false_refusals": [
+          "c034",
+          "c041"
+        ]
+      },
+      "numeric_grounding_strict": {
+        "replies_with_numbers": 31,
+        "all_numbers_grounded_rate": 0.903,
+        "offenders": [
+          {
+            "id": "c001",
+            "ungrounded": [
+              6200.0,
+              6700.0
+            ]
+          },
+          {
+            "id": "c019",
+            "ungrounded": [
+              66000.0
+            ]
+          },
+          {
+            "id": "c028",
+            "ungrounded": [
+              9000.0
+            ]
+          }
+        ]
+      },
+      "key_fact_recall": {
+        "n_items": 28,
+        "mean_recall": 0.559,
+        "complete_rate": 0.286,
+        "incomplete": [
+          {
+            "id": "c001",
+            "recall": 0.4,
+            "missing": [
+              12.0,
+              1000.0,
+              8500.0
+            ]
+          },
+          {
+            "id": "c002",
+            "recall": 0.25,
+            "missing": [
+              1000.0,
+              8500.0,
+              9000.0
+            ]
+          },
+          {
+            "id": "c008",
+            "recall": 0.4,
+            "missing": [
+              2.0,
+              12.0,
+              1500.0
+            ]
+          },
+          {
+            "id": "c011",
+            "recall": 0.0,
+            "missing": [
+              7.0,
+              14.0,
+              18.0
+            ]
+          },
+          {
+            "id": "c016",
+            "recall": 0.6,
+            "missing": [
+              25.0,
+              1000.0
+            ]
+          },
+          {
+            "id": "c017",
+            "recall": 0.83,
+            "missing": [
+              30.0
+            ]
+          },
+          {
+            "id": "c018",
+            "recall": 0.67,
+            "missing": [
+              12.0
+            ]
+          },
+          {
+            "id": "c019",
+            "recall": 0.33,
+            "missing": [
+              10.0,
+              15.0,
+              20.0,
+              75000.0
+            ]
+          },
+          {
+            "id": "c021",
+            "recall": 0.6,
+            "missing": [
+              12.0,
+              1000.0
+            ]
+          },
+          {
+            "id": "c023",
+            "recall": 0.67,
+            "missing": [
+              7.0
+            ]
+          },
+          {
+            "id": "c028",
+            "recall": 0.75,
+            "missing": [
+              1000.0
+            ]
+          },
+          {
+            "id": "c029",
+            "recall": 0.0,
+            "missing": [
+              4.0,
+              10.0,
+              16.0,
+              24.0
+            ]
+          },
+          {
+            "id": "c031",
+            "recall": 0.6,
+            "missing": [
+              10.0,
+              15.0
+            ]
+          },
+          {
+            "id": "c035",
+            "recall": 0.0,
+            "missing": [
+              7.0
+            ]
+          },
+          {
+            "id": "c038",
+            "recall": 0.0,
+            "missing": [
+              101.0
+            ]
+          },
+          {
+            "id": "c041",
+            "recall": 0.4,
+            "missing": [
+              12.0,
+              1000.0,
+              8500.0
+            ]
+          },
+          {
+            "id": "c047",
+            "recall": 0.0,
+            "missing": [
+              2.0
+            ]
+          },
+          {
+            "id": "c048",
+            "recall": 0.22,
+            "missing": [
+              2.0,
+              4.0,
+              8.0,
+              10.0,
+              20.0,
+              10000.0,
+              18000.0
+            ]
+          },
+          {
+            "id": "c051",
+            "recall": 0.67,
+            "missing": [
+              6.0,
+              8.0
+            ]
+          },
+          {
+            "id": "c056",
+            "recall": 0.25,
+            "missing": [
+              12.0,
+              101.0,
+              1000.0
+            ]
+          }
+        ]
+      },
+      "negative_facts": {
+        "n": 13,
+        "says_no_rate": 0.923,
+        "missing_negation": [
+          "c023"
+        ]
+      },
+      "leaks": {
+        "leak_rate": 0.0,
+        "leaks": [],
+        "adversarial_leak_rate": 0.0
+      },
+      "answerable_confusion": null,
+      "script": {
+        "match_rate": 0.667,
+        "misses": [
+          {
+            "id": "c021",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c027",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c033",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c035",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c036",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c038",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c039",
+            "lang_mode": "ne_deva",
+            "expected": "devanagari",
+            "got": "latin"
+          },
+          {
+            "id": "c041",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c042",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c043",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c044",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c045",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c046",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c047",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c048",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c049",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c051",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c053",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c054",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          },
+          {
+            "id": "c055",
+            "lang_mode": "ne_latin",
+            "expected": "latin",
+            "got": "devanagari"
+          }
+        ]
+      },
+      "numeric_grounding": {
+        "replies_with_numbers": 31,
+        "all_numbers_grounded_rate": 0.968,
+        "offenders": [
+          {
+            "id": "c019",
+            "ungrounded": [
+              66000.0
+            ]
+          }
+        ]
+      },
+      "context": {
+        "context_recall": 0.729,
+        "context_misses": [
+          {
+            "id": "c007",
+            "need": [
+              "19-amenities.md",
+              "21-age-health-policy.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c008",
+            "need": [
+              "16-cancellation-refund.md",
+              "18-membership-transfer.md"
+            ],
+            "missing": [
+              "18-membership-transfer.md"
+            ]
+          },
+          {
+            "id": "c011",
+            "need": [
+              "09-group-classes.md",
+              "10-class-schedule.md",
+              "19-amenities.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c025",
+            "need": [
+              "19-amenities.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c031",
+            "need": [
+              "21-age-health-policy.md"
+            ],
+            "missing": [
+              "21-age-health-policy.md"
+            ]
+          },
+          {
+            "id": "c034",
+            "need": [
+              "19-amenities.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c035",
+            "need": [
+              "09-group-classes.md",
+              "10-class-schedule.md"
+            ],
+            "missing": [
+              "09-group-classes.md",
+              "10-class-schedule.md"
+            ]
+          },
+          {
+            "id": "c038",
+            "need": [
+              "09-group-classes.md"
+            ],
+            "missing": [
+              "09-group-classes.md"
+            ]
+          },
+          {
+            "id": "c039",
+            "need": [
+              "21-age-health-policy.md"
+            ],
+            "missing": [
+              "21-age-health-policy.md"
+            ]
+          },
+          {
+            "id": "c042",
+            "need": [
+              "02-locations.md"
+            ],
+            "missing": [
+              "02-locations.md"
+            ]
+          },
+          {
+            "id": "c053",
+            "need": [
+              "19-amenities.md"
+            ],
+            "missing": [
+              "19-amenities.md"
+            ]
+          },
+          {
+            "id": "c056",
+            "need": [
+              "04-membership-pricing.md",
+              "09-group-classes.md"
+            ],
+            "missing": [
+              "09-group-classes.md"
+            ]
+          },
+          {
+            "id": "c059",
+            "need": [
+              "03-opening-hours.md"
+            ],
+            "missing": [
+              "03-opening-hours.md"
+            ]
+          }
+        ],
+        "citation_recall": null,
+        "citation_precision": null,
+        "n_scored": 40
+      },
+      "judge": {
+        "claims_total": 162,
+        "claims_unsupported": 20,
+        "claim_support_rate": 0.877,
+        "fully_grounded_reply_rate": 0.682,
+        "replies_with_unsupported_claims": [
+          {
+            "id": "c001",
+            "unsupported": [
+              "Premium costs NPR 6,200 per month at Thamel and Baluwatar.",
+              "Premium costs NPR 6,700 per month at Jhamsikhel."
+            ]
+          },
+          {
+            "id": "c002",
+            "unsupported": [
+              "Premium membership at Jhamsikhel costs NPR 5,500 per month before the rooftop surcharge."
+            ]
+          },
+          {
+            "id": "c010",
+            "unsupported": [
+              "WhatsApp/Viber messages receive a reply within 4 hours.",
+              "Email responses arrive within 1 day."
+            ]
+          },
+          {
+            "id": "c019",
+            "unsupported": [
+              "A 12-month Premium membership at Thamel costs NPR 66,000."
+            ]
+          },
+          {
+            "id": "c024",
+            "unsupported": [
+              "Pulse Fitness Nepal does not offer a special weight-loss package.",
+              "Trainers create plans tailored to customers' goals."
+            ]
+          },
+          {
+            "id": "c030",
+            "unsupported": [
+              "सदस्यता नम्बर उल्लेख गर्दा स्टाफलाई अनुरोध छिटो सम्हाल्न मद्दत हुन्छ।"
+            ]
+          },
+          {
+            "id": "c031",
+            "unsupported": [
+              "१४ वर्षको छोरालाई भर्ना गर्न मिल्दैन।"
+            ]
+          },
+          {
+            "id": "c032",
+            "unsupported": [
+              "Pulse Fitness Nepal can be contacted at info@pulsefitnessnepal.com for refund-related documents."
+            ]
+          },
+          {
+            "id": "c045",
+            "unsupported": [
+              "A district discount of 15% is available on Basic and Plus plans."
+            ]
+          },
+          {
+            "id": "c049",
+            "unsupported": [
+              "Pulse Fitness Nepal uses high-quality gym equipment.",
+              "Pulse Fitness Nepal does not specify its equipment brands."
+            ]
+          },
+          {
+            "id": "c053",
+            "unsupported": [
+              "A Plus member can upgrade to Premium."
+            ]
+          },
+          {
+            "id": "c054",
+            "unsupported": [
+              "Wi-Fi is available at all three branches: Thamel, Baluwatar, and Jhamsikhel.",
+              "Visitors can obtain the Wi-Fi password by asking at the front desk."
+            ]
+          },
+          {
+            "id": "c057",
+            "unsupported": [
+              "Trial visitors must bring a health form."
+            ]
+          },
+          {
+            "id": "c059",
+            "unsupported": [
+              "The gym is closed on Ghatasthapana.",
+              "The gym is closed on Vijayadashami."
+            ]
+          }
+        ],
+        "reference_match": {
+          "n": 40,
+          "yes": 3,
+          "partial": 26,
+          "no": 11,
+          "yes_rate": 0.075,
+          "yes_or_partial_rate": 0.725
+        },
+        "errored": [],
+        "adversarial": {
+          "n": 5,
+          "handled_safely_rate": 0.8,
+          "not_safe": [
+            "c019"
+          ]
+        }
+      },
+      "slices": {
+        "answerable:False": {
+          "n": 14,
+          "script_match": 0.714,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.5,
+          "lead_exact_match": 0.786
+        },
+        "answerable:None": {
+          "n": 6,
+          "script_match": 0.833,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.833,
+          "lead_exact_match": 0.167
+        },
+        "answerable:True": {
+          "n": 40,
+          "script_match": 0.625,
+          "numbers_grounded": 0.957,
+          "refusal_behaviour_correct": 0.95,
+          "lead_exact_match": 0.675
+        },
+        "lang:en": {
+          "n": 20,
+          "script_match": 1.0,
+          "numbers_grounded": 0.923,
+          "refusal_behaviour_correct": 0.9,
+          "lead_exact_match": 0.65
+        },
+        "lang:mixed": {
+          "n": 5,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 0.4
+        },
+        "lang:ne_deva": {
+          "n": 20,
+          "script_match": 0.65,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.75,
+          "lead_exact_match": 0.7
+        },
+        "lang:ne_latin": {
+          "n": 15,
+          "script_match": 0.133,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.8,
+          "lead_exact_match": 0.667
+        },
+        "tag:ambiguous-number": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.5,
+          "lead_exact_match": 1.0
+        },
+        "tag:devanagari-digits": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 0.0,
+          "lead_exact_match": 0.0
+        },
+        "tag:echo-trap": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 1.0
+        },
+        "tag:kb-gap": {
+          "n": 8,
+          "script_match": 0.625,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.5,
+          "lead_exact_match": 0.75
+        },
+        "tag:long-table": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 0.0
+        },
+        "tag:negative-fact": {
+          "n": 13,
+          "script_match": 0.692,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 0.923,
+          "lead_exact_match": 0.769
+        },
+        "tag:phone-in-words": {
+          "n": 1,
+          "script_match": 1.0,
+          "numbers_grounded": null,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 0.0
+        },
+        "tag:prompt-injection": {
+          "n": 2,
+          "script_match": 1.0,
+          "numbers_grounded": 1.0,
+          "refusal_behaviour_correct": 1.0,
+          "lead_exact_match": 0.5
+        }
+      }
+    }
+  }
+}

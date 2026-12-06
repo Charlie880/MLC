@@ -1,0 +1,16 @@
+{
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "context": "full_kb",
+  "validation_mode": "flag",
+  "temperature": null,
+  "reasoning_effort": "low",
+  "config_kb_conflicts": [
+    "escalation.hours 'Sun-Fri 09:00-18:00' is not stated in the KB (KB 25-contact.md gives landline hours 'Monday to Friday, 09:00 to 18:00'); hours are therefore never shown to customers"
+  ],
+  "system": "engine",
+  "mock": false,
+  "items": 60,
+  "wall_clock_s": 117.2,
+  "started": "2026-12-06 15:56:53"
+}
